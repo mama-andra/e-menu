@@ -1,824 +1,1140 @@
 <!DOCTYPE html>
-<html lang="id" class="light">
-
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>Dimsum Mama Andra - Menu Online</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  
+  <!-- ========================================================== -->
+  <!-- 0. HIGH-SPEED NETWORK ACCELERATORS (PRECONNECT & DNS-PREFETCH) -->
+  <!-- ========================================================== -->
+  <link rel="preconnect" href="https://script.google.com" crossorigin>
+  <link rel="dns-prefetch" href="https://script.google.com">
+  <link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin>
+  <link rel="dns-prefetch" href="https://lh3.googleusercontent.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- ========================================================== -->
+  <!-- 1. PRIMARY SEO & SEARCH ENGINE METADATA                    -->
+  <!-- ========================================================== -->
+  <title>D'Masakin Dimsum by Mama Andra | Dimsum Mentai, Wonton &amp; Frozen Pasar Kemis Tangerang</title>
+  <meta name="title" content="D'Masakin Dimsum by Mama Andra | Dimsum Mentai, Wonton &amp; Frozen Pasar Kemis Tangerang">
+  <meta name="description" content="Pesan Dimsum Mentai, Dimsum Kukus, Dimsum Goreng isi keju lumer, Wonton Chili Oil, Cake &amp; Buket Dimsum, serta Frozen Dimsum Mama Andra di Pasar Kemis Tangerang. Fresh, halal, higienis &amp; praktis via WhatsApp.">
+  <meta name="author" content="D'Masakin Dimsum by Mama Andra">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://mama-andra.my.id/">
 
-    <!-- Preconnect Google Fonts & CDNs for Accelerated First Paint -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <!-- Geolocation Meta Tags (Local SEO Pasar Kemis, Tangerang) -->
+  <meta name="geo.region" content="ID-BT">
+  <meta name="geo.placename" content="Pasar Kemis, Tangerang, Banten">
+  <meta name="geo.position" content="-6.1702;106.5292">
+  <meta name="ICBM" content="-6.1702, 106.5292">
 
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Newsreader (Serif Editorial), Space Grotesk, Plus Jakarta Sans & FontAwesome Icons -->
-    <link
-        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;600;700;800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- ========================================================== -->
+  <!-- 2. FAVICON & TOUCH ICONS                                   -->
+  <!-- ========================================================== -->
+  <link rel="icon" type="image/x-icon" href="https://mama-andra.my.id/images/favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="https://mama-andra.my.id/images/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://mama-andra.my.id/images/favicon.ico">
 
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Plus Jakarta Sans', 'sans-serif'],
-                        display: ['Space Grotesk', 'sans-serif'],
-                        serif: ['Newsreader', 'serif'],
-                    },
-                    colors: {
-                        brand: {
-                            red: '#2E6F40', /* Matcha Green Utama */
-                            dark: '#F4F7F5', /* Latar Belakang Cream Mint Segar */
-                            panel: '#FFFFFF', /* Panel Putih Bersih */
-                            accent: '#10B981', /* Aksen Neon Green */
-                        },
-                        matcha: {
-                            50: '#F4F7F5',
-                            100: '#E6EFE9',
-                            200: '#CDE1D4',
-                            300: '#A7C9B2',
-                            400: '#6FA480',
-                            500: '#2E6F40',
-                            600: '#255B34',
-                            700: '#1F4A2B',
-                            800: '#1A3B23',
-                            900: '#142E1C',
-                            dark: '#1A2E22',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+  <!-- ========================================================== -->
+  <!-- 3. OPEN GRAPH PROTOCOL (WHATSAPP, TELEGRAM, FACEBOOK)       -->
+  <!-- ========================================================== -->
+  <meta property="og:type" content="restaurant.restaurant">
+  <meta property="og:site_name" content="D'Masakin Dimsum by Mama Andra">
+  <meta property="og:url" content="https://mama-andra.my.id/">
+  <meta property="og:title" content="D'Masakin Dimsum by Mama Andra - Dimsum Mentai &amp; Wonton Pasar Kemis Tangerang">
+  <meta property="og:description" content="Kelezatan Dimsum Mentai, Dimsum Kukus, Goreng Keju, Wonton Chili Oil &amp; Frozen khas Mama Andra. Pesan online via WhatsApp praktis, fresh &amp; higienis!">
+  <meta property="og:image" content="https://mama-andra.my.id/images/banner5.png">
+  <meta property="og:image:secure_url" content="https://mama-andra.my.id/images/banner5.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="D'Masakin Dimsum by Mama Andra Promo Banner">
+  <meta property="og:locale" content="id_ID">
 
-    <style>
-        @keyframes floatArrow {
+  <!-- ========================================================== -->
+  <!-- 4. TWITTER CARDS METADATA                                  -->
+  <!-- ========================================================== -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://mama-andra.my.id/">
+  <meta name="twitter:title" content="D'Masakin Dimsum by Mama Andra - Menu Online">
+  <meta name="twitter:description" content="Pesan Dimsum Mentai, Wonton, Cake &amp; Buket Dimsum, serta Frozen Dimsum Mama Andra di Pasar Kemis Tangerang via WhatsApp.">
+  <meta name="twitter:image" content="https://mama-andra.my.id/images/banner5.png">
 
-            0%,
-            100% {
-                transform: translateY(0) translateX(0);
-            }
+  <!-- FontAwesome Icons & Google Fonts (Zero Tailwind Compiler JS Overhead) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700;800;900&display=swap" rel="stylesheet">
 
-            50% {
-                transform: translateY(-8px) translateX(6px);
-            }
-        }
+  <!-- ========================================================== -->
+  <!-- 5. SCHEMA.ORG LOCAL BUSINESS & RESTAURANT STRUCTURED DATA -->
+  <!-- ========================================================== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["Restaurant", "FoodEstablishment"],
+    "@id": "https://mama-andra.my.id/#restaurant",
+    "name": "D'Masakin Dimsum by Mama Andra",
+    "alternateName": [
+      "Dimsum Mama Andra",
+      "Dmasakin Dimsum",
+      "D'masakin Dimsum",
+      "Mama Andra Dimsum",
+      "Dimsum Tangerang",
+      "Dimsum Pasar Kemis",
+      "Dimsum Bumi Indah"
+    ],
+    "url": "https://mama-andra.my.id/",
+    "logo": "https://mama-andra.my.id/images/favicon.ico",
+    "image": "https://mama-andra.my.id/images/banner5.png",
+    "description": "D'Masakin Dimsum by Mama Andra adalah spesialis olahan dimsum premium di Pasar Kemis, Tangerang. Menyajikan dimsum kukus padat daging, dimsum mentai tobiko premium, dimsum goreng isi keju lumer renyah, wonton kuah creamy, wonton chili oil gurih pedas, kreasi unik cake & buket dimsum perayaan, serta dimsum beku (frozen) higienis tanpa bahan pengawet.",
+    "telephone": "+6281295734174",
+    "servesCuisine": [
+      "Dimsum",
+      "Chinese",
+      "Asian",
+      "Indonesian Halal Snack",
+      "Frozen Food"
+    ],
+    "priceRange": "Rp 12.000 - Rp 150.000",
+    "currenciesAccepted": "IDR",
+    "paymentAccepted": "Cash, QRIS, Bank Transfer (BCA, Mandiri, BRI)",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Cluster Udayana Blok UU20 RT.03/020, Perumahan Bumi Indah, Desa Sukamantri",
+      "addressLocality": "Pasar Kemis",
+      "addressRegion": "Banten",
+      "postalCode": "15560",
+      "addressCountry": "ID"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -6.1702,
+      "longitude": 106.5292
+    },
+    "hasMap": "https://maps.google.com/?cid=7425564393910729952",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "bestRating": "5",
+      "worstRating": "1",
+      "ratingCount": "61",
+      "reviewCount": "61"
+    },
+    "areaServed": [
+      {
+        "@type": "AdministrativeArea",
+        "name": "Pasar Kemis"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Bumi Indah"
+      },
+      {
+        "@type": "City",
+        "name": "Tangerang"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Sukamantri"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Rajeg"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Cikupa"
+      }
+    ],
+    "hasMenu": "https://mama-andra.my.id/",
+    "menu": "https://mama-andra.my.id/",
+    "sameAs": [
+      "https://maps.google.com/?cid=7425564393910729952",
+      "https://maps.app.goo.gl/oS9tVrS7U78ERqcG7",
+      "https://www.instagram.com/dmasakindimsum/",
+      "https://www.tiktok.com/@dmasakindimsum"
+    ]
+  }
+  </script>
 
-        @keyframes pulseGlow {
+  <!-- PURE LIGHTWEIGHT INLINE CSS (100% TEMA CERAH WEBAPP D'MASAKIN) -->
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      height: 100vh;
+      height: 100dvh;
+      overflow: hidden;
+      background-color: #F4F7F5;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
 
-            0%,
-            100% {
-                opacity: 1;
-                transform: scale(1);
-            }
+    #gasFrame {
+      border: none;
+      width: 100%;
+      height: 100%;
+      height: 100vh;
+      height: 100dvh;
+      display: block;
+      margin: 0;
+      padding: 0;
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 10;
+      background-color: #F4F7F5;
+    }
 
-            50% {
-                opacity: 0.7;
-                transform: scale(1.08);
-            }
-        }
+    /* PRELOADER SCREEN TUNGGAL (OPTIMASI 2: IKON DIMSUM MAMA ANDRA + PROGRESS BAR) */
+    #preloader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      height: 100%;
+      height: 100vh;
+      height: 100dvh;
+      background-color: #F4F7F5;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      transition: opacity 0.24s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+      pointer-events: all;
+    }
 
-        .animate-float-arrow {
-            animation: floatArrow 1.5s ease-in-out infinite;
-        }
+    .loader-card {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(46, 111, 64, 0.14);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 32px 28px;
+      border-radius: 32px;
+      box-shadow: 0 20px 50px rgba(46, 111, 64, 0.1);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      width: 300px;
+      max-width: 88%;
+      box-sizing: border-box;
+      margin: auto;
+    }
 
-        .animate-pulse-glow {
-            animation: pulseGlow 1.8s ease-in-out infinite;
-        }
+    .loader-icon-wrap {
+      position: relative;
+      width: 80px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
 
-        .dashed-matcha {
-            border-bottom: 1.5px dashed #A7C9B2;
-            width: 100%;
-            margin: 16px 0;
-        }
-    </style>
+    .loader-dimsum-svg {
+      width: 62px;
+      height: 62px;
+      fill: none;
+      stroke: #2E6F40;
+      stroke-width: 2;
+      filter: drop-shadow(0 0 12px rgba(46, 111, 64, 0.15));
+    }
 
-    <?!= include('css'); ?>
+    .spinner-ring {
+      position: absolute;
+      inset: 0;
+      border: 4px solid transparent;
+      border-top-color: #2E6F40;
+      border-bottom-color: #10B981;
+      border-radius: 50%;
+      -webkit-animation: spin 0.95s linear infinite;
+      animation: spin 0.95s linear infinite;
+      box-sizing: border-box;
+    }
+
+    .loader-text-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .loader-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      color: #1A2E22;
+      letter-spacing: 0.04em;
+      margin: 0;
+      text-transform: uppercase;
+    }
+
+    .loader-subtitle {
+      font-size: 10px;
+      font-weight: 700;
+      color: #5A6F62;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin: 0;
+      min-height: 15px;
+      transition: opacity 0.16s ease;
+    }
+
+    .loader-progress-track {
+      width: 100%;
+      height: 6px;
+      background-color: #F1F5F9;
+      border: 1px solid #E2E8F0;
+      border-radius: 9999px;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+
+    .loader-progress-bar {
+      height: 100%;
+      width: 15%;
+      background: linear-gradient(90deg, #2E6F40 0%, #34D399 100%);
+      border-radius: 9999px;
+      transition: width 0.15s cubic-bezier(0.2, 0.8, 0.4, 1);
+    }
+
+    .loader-slow-actions {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-top: 4px;
+      border-top: 1px dashed #DCE8E0;
+    }
+
+    .btn-loader-retry {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background-color: #2E6F40;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 11.5px;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      box-shadow: 0 4px 12px rgba(46, 111, 64, 0.18);
+      transition: transform 0.1s, background-color 0.15s;
+    }
+    .btn-loader-retry:active {
+      transform: scale(0.97);
+    }
+
+    .btn-loader-wa {
+      width: 100%;
+      padding: 9.5px 14px;
+      border-radius: 14px;
+      background-color: #FFFFFF;
+      color: #2E6F40;
+      border: 1.5px solid #CBE2D2;
+      font-weight: 800;
+      font-size: 11.5px;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      box-sizing: border-box;
+    }
+
+    @-webkit-keyframes spin {
+      0% { -webkit-transform: rotate(0deg); }
+      100% { -webkit-transform: rotate(360deg); }
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes floatArrow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+    .animate-float-arrow {
+      animation: floatArrow 1.5s ease-in-out infinite;
+    }
+
+    /* W3C & Google-Compliant Accessible Bot Layer (Anti-Bocor Desktop) */
+    .crawler-semantic-layer {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+      z-index: -1 !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
+    }
+
+    /* STYLING KHUSUS PENYELAMAT ANDROID INSTAGRAM */
+    #androidInstaTopBanner {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 10002;
+      background-color: #171717;
+      color: #ffffff;
+      padding: 10px 16px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+      border-bottom: 1px solid rgba(245, 158, 11, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      box-sizing: border-box;
+    }
+    .android-banner-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .android-chrome-box {
+      width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      background-color: #fbbf24;
+      color: #0a0a0a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+    .android-banner-text {
+      font-size: 11px;
+      font-weight: 600;
+      color: #e2e8f0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .android-banner-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .btn-open-chrome {
+      padding: 5px 12px;
+      background-color: #fbbf24;
+      color: #0a0a0a;
+      font-weight: 900;
+      font-size: 10px;
+      border-radius: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+    .btn-open-chrome:active {
+      transform: scale(0.95);
+    }
+    .btn-close-banner {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      color: #94a3b8;
+      background: transparent;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .btn-close-banner:hover {
+      color: #ffffff;
+    }
+
+    /* ====================================================================== */
+    /* STYLING PANDUAN IPHONE INSTAGRAM (TEMA CERAH SENADA WEBAPP D'MASAKIN)  */
+    /* ====================================================================== */
+    #iosFloatingArrowGuide {
+      position: fixed;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      pointer-events: none;
+      z-index: 10005;
+    }
+    .arrow-guide-badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background-color: #2E6F40;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 10.5px;
+      padding: 7px 13px;
+      border-radius: 9999px;
+      box-shadow: 0 8px 20px rgba(46, 111, 64, 0.25);
+      border: 1.5px solid #ffffff;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    #iosInstagramGuideScreen {
+      position: fixed;
+      inset: 0;
+      z-index: 10004;
+      overflow-y: auto;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: #F4F7F5;
+      color: #1A2E22;
+      box-sizing: border-box;
+    }
+    .ios-guide-card {
+      background: #FFFFFF;
+      border: 1px solid #DCE8E0;
+      padding: 26px 22px 22px;
+      border-radius: 28px;
+      box-shadow: 0 16px 40px -10px rgba(26, 46, 34, 0.08);
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      max-width: 350px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .ios-brand-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .ios-logo-box {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      background: #FFFFFF;
+      border: 1px solid #E2ECE5;
+      padding: 6px;
+      margin: 0 auto 10px;
+      box-shadow: 0 6px 16px rgba(46, 111, 64, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .ios-logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+    .ios-brand-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 800;
+      font-size: 18px;
+      color: #1A2E22;
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+    .ios-brand-sub {
+      font-size: 9.5px;
+      color: #2E6F40;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      margin: 3px 0 0;
+    }
+    .ios-iphone-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: #EBF4EE;
+      color: #2E6F40;
+      border: 1px solid #CBE2D2;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      font-size: 10.5px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .ios-card-desc {
+      font-size: 12px;
+      color: #5A6F62;
+      font-weight: 600;
+      line-height: 1.45;
+      margin: 0 0 14px;
+    }
+    .ios-steps-box {
+      background-color: #F4F7F5;
+      border: 1px solid #E2ECE5;
+      padding: 14px 15px;
+      border-radius: 18px;
+      text-align: left;
+      margin: 0 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .ios-step-row {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .ios-step-row.border-top {
+      border-top: 1px solid #E2ECE5;
+      padding-top: 10px;
+    }
+    .ios-step-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: #2E6F40;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 10.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .ios-step-text {
+      font-size: 12px;
+      color: #1A2E22;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+    .ios-actions-group {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .btn-copy-link {
+      width: 100%;
+      padding: 12.5px 14px;
+      border-radius: 15px;
+      background-color: #2E6F40;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.01em;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 6px 16px rgba(46, 111, 64, 0.18);
+      transition: transform 0.1s, background-color 0.15s;
+    }
+    .btn-copy-link:active {
+      transform: scale(0.97);
+    }
+    .btn-copy-link:hover {
+      background-color: #255B34;
+    }
+    .btn-wa-direct {
+      width: 100%;
+      padding: 11.5px 14px;
+      border-radius: 15px;
+      background-color: #FFFFFF;
+      color: #2E6F40;
+      border: 1.5px solid #CBE2D2;
+      font-weight: 800;
+      font-size: 12px;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-sizing: border-box;
+      transition: background-color 0.15s;
+    }
+    .btn-wa-direct:hover {
+      background-color: #F4F7F5;
+    }
+    .ios-footer-copy {
+      font-size: 10px;
+      color: #82968A;
+      font-weight: 600;
+      margin: 16px 0 0;
+      text-align: center;
+    }
+    .hidden {
+      display: none !important;
+    }
+  </style>
 </head>
+<body>
 
-<body class="text-[#1A2E22] min-h-screen min-h-[100dvh] flex justify-center overflow-x-hidden font-sans select-none">
-
-    <!-- PRELOADER SCREEN -->
-    <div id="premiumLoaderScreen"
-        class="fixed inset-0 bg-[#F4F7F5] z-[9999] flex flex-col items-center justify-center transition-all duration-700 ease-out">
-        <div
-            class="bg-white/90 border border-emerald-100/80 backdrop-blur-md p-8 rounded-[32px] flex flex-col items-center gap-6 max-w-xs w-11/12 shadow-[0_20px_50px_rgba(46,111,64,0.1)]">
-            <div class="relative w-20 h-20 flex items-center justify-center animate-bounce-subtle">
-                <svg viewBox="0 0 100 100"
-                    class="w-16 h-16 fill-none stroke-[#2E6F40] stroke-[2] drop-shadow-[0_0_15px_rgba(46,111,64,0.15)]">
-                    <path d="M43,24 Q39,16 43,8 M50,22 Q46,12 50,4 M57,24 Q53,16 57,8" fill="none" stroke="#2E6F40"
-                        stroke-width="4.5" stroke-linecap="round" />
-                    <path d="M50,28 C30,28 20,44 20,65 C20,83 32,92 50,92 C68,92 80,83 80,65 C80,44 70,28 50,28 Z"
-                        fill="#ffffff" stroke="#2E6F40" stroke-width="3" />
-                    <path d="M50,28 Q44,56 36,80 L50,86 Q56,56 64,80 M50,28 Q34,48 24,72 M50,28 Q66,48 76,72"
-                        fill="none" stroke="#e2e8f0" stroke-width="3" stroke-linecap="round" />
-                </svg>
-                <div
-                    class="absolute inset-0 border-4 border-t-[#2E6F40] border-r-transparent border-b-brand-accent border-l-transparent rounded-full animate-spin">
-                </div>
-            </div>
-            <div class="text-center space-y-1">
-                <h3 class="font-display font-bold text-lg text-[#1A2E22] tracking-wide">MAMA ANDRA</h3>
-                <p class="text-[10px] text-[#5A6F62] uppercase tracking-widest font-semibold">Menghubungkan ke Menu
-                    Online...</p>
-            </div>
-            <div class="w-full bg-slate-100 h-1.5 rounded-full overflow-hidden border border-slate-200">
-                <div id="loaderProgressBar" class="h-full bg-gradient-to-r from-[#2E6F40] to-emerald-400 rounded-full"
-                    style="width: 15%"></div>
-            </div>
-        </div>
+  <!-- Screen Preloader Tunggal dengan Progress Bar & Ikon Dimsum Mama Andra (Optimasi 2) -->
+  <div id="preloader" aria-live="polite">
+    <div class="loader-card">
+      <div class="loader-icon-wrap">
+        <svg viewBox="0 0 100 100" class="loader-dimsum-svg">
+          <path d="M43,24 Q39,16 43,8 M50,22 Q46,12 50,4 M57,24 Q53,16 57,8" fill="none" stroke="#2E6F40" stroke-width="4.5" stroke-linecap="round" />
+          <path d="M50,28 C30,28 20,44 20,65 C20,83 32,92 50,92 C68,92 80,83 80,65 C80,44 70,28 50,28 Z" fill="#ffffff" stroke="#2E6F40" stroke-width="3" />
+          <path d="M50,28 Q44,56 36,80 L50,86 Q56,56 64,80 M50,28 Q34,48 24,72 M50,28 Q66,48 76,72" fill="none" stroke="#e2e8f0" stroke-width="3" stroke-linecap="round" />
+        </svg>
+        <div class="spinner-ring"></div>
+      </div>
+      <div class="loader-text-group">
+        <h3 class="loader-title">MAMA ANDRA</h3>
+        <p id="loaderStatusText" class="loader-subtitle">Menghubungkan ke Dapur...</p>
+      </div>
+      <div class="loader-progress-track">
+        <div id="loaderProgressBar" class="loader-progress-bar"></div>
+      </div>
+      <!-- Tombol Bantuan Darurat Jika Koneksi Pengguna Sangat Lambat / Macet (>10 Detik) -->
+      <div id="loaderSlowActions" class="loader-slow-actions hidden">
+        <button type="button" onclick="reloadCatalogFrame()" class="btn-loader-retry">
+          <i class="fa-solid fa-rotate-right"></i>
+          <span>Muat Ulang Menu</span>
+        </button>
+        <a href="https://wa.me/6281295734174?text=Halo%20Admin%20Dimsum%20Mama%20Andra,%20saya%20ingin%20memesan%20dimsum" target="_blank" rel="noopener noreferrer" class="btn-loader-wa">
+          <i class="fa-brands fa-whatsapp" style="font-size:13px;"></i>
+          <span>Pesan via WhatsApp</span>
+        </a>
+      </div>
     </div>
-    <script>
-        try {
-            if (window.self !== window.top) {
-                var _earlyInnerLoader = document.getElementById("premiumLoaderScreen");
-                if (_earlyInnerLoader) _earlyInnerLoader.style.display = "none";
-            }
-        } catch (e) { }
-    </script>
+  </div>
 
-    <div id="mobileContainerWrapper"
-        class="w-full max-w-md h-screen h-[100dvh] bg-[#F4F7F5] shadow-2xl border-x border-emerald-100/50 relative flex flex-col overflow-hidden">
+  <!-- Banner Keluar Cepat Khusus Pengguna Android Instagram WebView -->
+  <div id="androidInstaTopBanner" class="hidden">
+    <div class="android-banner-left">
+      <div class="android-chrome-box">
+        <i class="fa-brands fa-chrome"></i>
+      </div>
+      <span class="android-banner-text">
+        Buka di Chrome untuk fitur nota &amp; PDF terbaik
+      </span>
+    </div>
+    <div class="android-banner-actions">
+      <button type="button" onclick="openAndroidChromeIntent()" class="btn-open-chrome">
+        Buka Chrome
+      </button>
+      <button type="button" onclick="dismissAndroidBanner()" class="btn-close-banner">
+        <i class="fa-solid fa-xmark text-xs"></i>
+      </button>
+    </div>
+  </div>
 
-        <!-- FLOATING ARROW GUIDE FOR IOS INSTAGRAM -->
-        <div id="iosFloatingArrowGuide"
-            class="hidden fixed top-3 right-3 flex flex-col items-end pointer-events-none z-[10001] animate-float-arrow">
-            <div
-                class="flex items-center gap-1.5 bg-amber-400 text-neutral-950 font-black text-[9.5px] px-2.5 py-1 rounded-full shadow-lg border border-amber-300 uppercase tracking-wider whitespace-nowrap">
-                <span>Ketuk Titik Tiga Ini</span>
-                <i class="fa-solid fa-arrow-up text-[10px]"></i>
-            </div>
+  <!-- Penunjuk Sudut Kanan Atas untuk Pengguna iPhone di Instagram -->
+  <div id="iosFloatingArrowGuide" class="hidden animate-float-arrow">
+    <div class="arrow-guide-badge">
+      <span>Ketuk (•••) di sini</span>
+      <i class="fa-solid fa-arrow-up text-xs"></i>
+    </div>
+  </div>
+
+  <!-- Halaman Sambutan Pengguna iPhone di Instagram (Tema Cerah Senada WebApp D'Masakin) -->
+  <div id="iosInstagramGuideScreen" class="hidden">
+    <div class="ios-guide-card">
+      <!-- Logo & Nama Toko Resmi -->
+      <div class="ios-brand-header">
+        <div class="ios-logo-box">
+          <img src="https://mama-andra.my.id/images/favicon.ico" alt="Logo D'Masakin Dimsum">
         </div>
+        <h2 class="ios-brand-title">D'Masakin Dimsum</h2>
+        <p class="ios-brand-sub">by MAMA ANDRA</p>
+      </div>
 
-        <!-- SCREEN PETUNJUK KHUSUS IOS INSTAGRAM STORY -->
-        <div id="iosInstagramGuideScreen"
-            class="hidden absolute inset-0 z-[9998] overflow-y-auto no-scrollbar p-6 flex flex-col justify-between bg-gradient-to-b from-emerald-950 via-[#1A2E22] to-[#0D1812] text-white">
-            <div
-                class="absolute top-[-50px] right-[-50px] w-64 h-64 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none">
-            </div>
+      <!-- Penanda Khusus Pengguna iPhone -->
+      <div class="ios-iphone-pill">
+        <i class="fa-brands fa-apple" style="font-size:12px;"></i>
+        <span>Khusus Pengguna iPhone</span>
+      </div>
 
-            <div class="text-center space-y-2 relative z-10 pt-4">
-                <div
-                    class="w-20 h-20 rounded-3xl bg-white/10 border border-white/20 p-2 mx-auto backdrop-blur-md shadow-xl flex items-center justify-center">
-                    <svg viewBox="0 0 100 100" class="w-12 h-12 fill-none stroke-emerald-300 stroke-[2.5]">
-                        <path d="M43,24 Q39,16 43,8 M50,22 Q46,12 50,4 M57,24 Q53,16 57,8" stroke-width="4.5"
-                            stroke-linecap="round" />
-                        <path d="M50,28 C30,28 20,44 20,65 C20,83 32,92 50,92 C68,92 80,83 80,65 C80,44 70,28 50,28 Z"
-                            fill="#ffffff" stroke="#2E6F40" stroke-width="3" />
-                    </svg>
-                </div>
-                <div>
-                    <h2 class="font-display font-black text-xl tracking-tight text-white">D'MASAKIN DIMSUM</h2>
-                    <p class="text-[10px] text-emerald-300 font-bold uppercase tracking-widest mt-0.5">by MAMA ANDRA</p>
-                </div>
-            </div>
+      <p class="ios-card-desc">
+        Agar katalog menu dapat terbuka di iPhone Anda, silakan buka melalui Safari:
+      </p>
 
-            <div
-                class="bg-white/10 border border-white/15 backdrop-blur-xl p-6 rounded-[28px] shadow-2xl space-y-5 my-auto relative z-10 text-center">
-                <div
-                    class="w-16 h-16 rounded-3xl bg-amber-400 text-neutral-900 flex items-center justify-center text-3xl font-black mx-auto shadow-lg shadow-amber-400/20 animate-pulse-glow">
-                    <i class="fa-brands fa-apple"></i>
-                </div>
-
-                <div class="space-y-1">
-                    <h3 class="font-display font-black text-base text-amber-300 uppercase tracking-wider">
-                        Pengguna iPhone / iOS
-                    </h3>
-                    <p class="text-xs text-emerald-100 font-bold leading-snug">
-                        Buka di Chrome atau Safari untuk Akses Terbaik
-                    </p>
-                </div>
-
-                <div class="bg-black/30 border border-white/10 p-4 rounded-2xl text-left space-y-2.5">
-                    <div class="flex items-start gap-3">
-                        <span
-                            class="w-5 h-5 rounded-full bg-amber-400 text-neutral-900 font-black text-[10px] flex items-center justify-center flex-shrink-0 mt-0.5 shadow-xs">1</span>
-                        <span class="text-xs text-slate-200 font-medium leading-tight">
-                            Ketuk titik tiga <strong class="text-amber-300 font-bold">(•••)</strong> di pojok kanan atas
-                            layar ini.
-                        </span>
-                    </div>
-                    <div class="flex items-start gap-3 border-t border-white/10 pt-2.5">
-                        <span
-                            class="w-5 h-5 rounded-full bg-emerald-400 text-neutral-900 font-black text-[10px] flex items-center justify-center flex-shrink-0 mt-0.5 shadow-xs">2</span>
-                        <span class="text-xs text-slate-200 font-medium leading-tight">
-                            Pilih <strong class="text-white font-bold">"Buka di Safari"</strong> atau <strong
-                                class="text-white font-bold">"Buka di Chrome"</strong>.
-                        </span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="text-center space-y-2 relative z-10 pb-4">
-                <button type="button" onclick="continueToCatalogFromIosGuide()"
-                    class="text-[11px] font-bold text-emerald-300/80 hover:text-white hover:underline transition">
-                    Tetap Lanjut Lihat Menu di Instagram <i class="fa-solid fa-chevron-right text-[9px] ml-1"></i>
-                </button>
-                <p class="text-[9.5px] text-slate-400 font-medium">
-                    Crafted by <span class="text-slate-300">ZettBOT 3.3</span>
-                </p>
-            </div>
+      <!-- 2 Langkah Singkat & Jelas -->
+      <div class="ios-steps-box">
+        <div class="ios-step-row">
+          <span class="ios-step-badge">1</span>
+          <span class="ios-step-text">
+            Ketuk titik tiga <strong>(•••)</strong> di pojok kanan atas.
+          </span>
         </div>
-
-        <div id="instagramWebViewBanner"
-            class="hidden bg-amber-500 text-neutral-900 px-4 py-2 text-xs font-bold flex items-center justify-between shadow-md relative z-[10000] border-b border-amber-600/30">
-            <div class="flex items-center gap-2 min-w-0 pr-2">
-                <i class="fa-brands fa-instagram text-base flex-shrink-0 text-neutral-900"></i>
-                <span id="instaBannerText" class="truncate leading-tight text-[11px]">Buka di Chrome untuk fitur &amp;
-                    Nota PDF terbaik.</span>
-            </div>
-            <div class="flex items-center gap-1.5 flex-shrink-0">
-                <button id="instaBannerActionBtn" type="button" onclick="openAndroidChromeIntent()"
-                    class="bg-neutral-900 text-amber-300 px-2.5 py-1 rounded-lg text-[9.5px] font-extrabold uppercase tracking-wider active:scale-95 transition shadow-2xs">
-                    BUKA DI CHROME
-                </button>
-                <button type="button" onclick="dismissInstagramBanner()"
-                    class="w-6 h-6 rounded-full bg-black/10 flex items-center justify-center text-neutral-900 hover:bg-black/20 transition">
-                    <i class="fa-solid fa-xmark text-xs"></i>
-                </button>
-            </div>
+        <div class="ios-step-row border-top">
+          <span class="ios-step-badge">2</span>
+          <span class="ios-step-text">
+            Pilih <strong>"Buka di Browser Eksternal"</strong>.
+          </span>
         </div>
+      </div>
 
-        <!-- Ornamen Gradien Latar Belakang Elit -->
-        <div
-            class="absolute top-[-100px] left-1/2 -translate-x-1/2 w-[300px] h-[300px] bg-[#2E6F40]/5 rounded-full blur-[80px] -z-10">
-        </div>
+      <!-- Tombol Aksi -->
+      <div class="ios-actions-group">
+        <button type="button" id="btnCopyLinkIos" onclick="copyWebsiteLink()" class="btn-copy-link">
+          <i class="fa-regular fa-copy"></i>
+          <span id="btnCopyLinkText">Salin Link Menu</span>
+        </button>
 
-        <!-- PANEL SCROLL UTAMA -->
-        <div id="scrollContainer" class="flex-1 overflow-y-auto no-scrollbar flex flex-col relative z-10 scroll-smooth">
-
-            <header class="p-6 pt-8 flex items-start justify-between relative z-10">
-                <div class="flex items-start gap-4">
-                    <div class="flex-shrink-0">
-                        <img id="mainLogoImg" src="logo_2.png" alt="D'masakin Mama Andra"
-                            class="w-20 h-20 object-contain drop-shadow-md rounded-2xl border border-emerald-100/50 bg-white"
-                            onerror="this.onerror=null; this.src='https://placehold.co/120x120/2e6f40/ffffff?text=D%27masakin';">
-                    </div>
-                    <div>
-                        <h1 id="dimsumMenuTitle" onclick="handleTitleClick()"
-                            class="text-3xl font-display font-bold tracking-tight text-[#1A2E22] leading-tight cursor-default select-none">
-                            Dimsum<br /><span
-                                class="text-transparent bg-clip-text bg-gradient-to-r from-[#1A2E22] via-emerald-800 to-emerald-600">Menu</span>
-                        </h1>
-                        <p id="mainSubtitle" class="text-xs text-[#5A6F62] mt-1 uppercase tracking-wider font-semibold">
-                            by MAMA ANDRA</p>
-                        <div id="storeStatusHeaderBadge"
-                            class="mt-2 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[9px] font-bold uppercase tracking-wider transition-all duration-300">
-                            <span class="w-1.5 h-1.5 rounded-full"></span>
-                            <span id="storeStatusHeaderText">...</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="flex gap-2.5">
-                    <button id="searchIconButton" onclick="toggleSearchInput()"
-                        class="w-10 h-10 rounded-full bg-white border border-emerald-100 flex items-center justify-center hover:bg-slate-50 transition active:scale-95 text-[#2E6F40] shadow-sm">
-                        <i class="fa-solid fa-magnifying-glass text-sm"></i>
-                    </button>
-                    <button id="adminToggleBtn" onclick="switchToAdmin()"
-                        class="hidden w-10 h-10 rounded-full bg-white border border-emerald-100 flex items-center justify-center hover:border-brand-accent/50 transition active:scale-95 text-brand-accent shadow-sm">
-                        <i class="fa-solid fa-user-gear text-sm"></i>
-                    </button>
-                </div>
-            </header>
-
-            <div id="searchBarContainer" class="hidden px-6 pb-4 relative z-10 transition-all duration-300">
-                <div class="relative">
-                    <input type="text" id="searchInput" oninput="handleSearch(this.value)"
-                        placeholder="Cari siomay, hakau, wonton..."
-                        class="w-full bg-white border border-emerald-100 rounded-xl px-4 py-3 pl-10 text-sm focus:outline-none focus:border-[#2E6F40] text-[#1A2E22] shadow-sm transition">
-                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-[#5A6F62] text-sm"></i>
-                    <button onclick="clearSearch()"
-                        class="absolute right-3.5 top-3.5 text-[#5A6F62] hover:text-[#1A2E22]">
-                        <i class="fa-solid fa-circle-xmark"></i>
-                    </button>
-                </div>
-            </div>
-
-            <div id="bannerSliderContainer" class="hidden px-6 pb-2 pt-2 relative z-10">
-                <div class="relative w-full overflow-hidden">
-                    <div id="bannerSlider"
-                        class="flex overflow-x-auto snap-x snap-mandatory no-scrollbar pb-1 gap-4 scroll-smooth"
-                        onscroll="handleBannerScroll()">
-                        <!-- Slides iklan dinamis dirender via js_sliders.html -->
-                    </div>
-                    <div id="bannerDotsContainer" class="flex justify-center items-center gap-1.5 mt-3"></div>
-                </div>
-            </div>
-
-            <!-- VOUCHER PROMO WIDGET CONTAINER (SLD-VCH) -->
-            <div id="section-SLD-VCH">
-                <div id="voucherWidgetContainer" class="hidden px-6 pb-2 pt-1 relative z-10">
-                    <!-- Rendered dynamically via js_sliders.html -->
-                </div>
-            </div>
-
-            <div
-                class="sticky top-0 bg-[#F4F7F5]/95 backdrop-blur-md z-30 px-6 py-1 border-b border-emerald-100/40 flex flex-col gap-1 shadow-[0_4px_20px_rgba(46,111,64,0.03)]">
-                <div id="categoriesTabs" class="flex flex-col gap-1 items-center w-full py-0.5 overflow-visible">
-                    <div class="flex flex-nowrap gap-1.5 justify-center w-full py-0.5">
-                        <div class="h-[28px] w-14 bg-slate-200/40 rounded-full flex-shrink-0"></div>
-                        <div class="h-[28px] w-16 bg-slate-200/40 rounded-full flex-shrink-0"></div>
-                        <div class="h-[28px] w-12 bg-slate-200/40 rounded-full flex-shrink-0"></div>
-                    </div>
-                </div>
-
-                <!-- Banner Peringatan Saat Toko Tutup -->
-                <div id="storeClosedBanner"
-                    class="hidden relative bg-white border border-[#E5252A] rounded-2xl shadow-md overflow-hidden flex items-stretch min-h-[68px] transition-all duration-300 my-1">
-                    <div
-                        class="bg-[#E5252A] px-3.5 flex items-center justify-center flex-shrink-0 min-w-[52px] select-none">
-                        <div
-                            class="w-7 h-7 rounded-full bg-white flex items-center justify-center text-[#E5252A] font-black text-base shadow-2xs">
-                            <i class="fa-solid fa-exclamation"></i>
-                        </div>
-                    </div>
-
-                    <div class="flex-1 py-2.5 px-3 pr-8 text-left flex flex-col justify-center min-w-0">
-                        <h4 class="font-display font-bold text-[13px] text-neutral-900 leading-tight">
-                            Toko sedang tutup
-                        </h4>
-                        <p
-                            class="text-[10.5px] min-[375px]:text-[11px] text-neutral-700 leading-snug font-medium mt-0.5">
-                            <span>Saat ini toko sedang tutup. Jam operasional toko 09.00 - 17.00. Anda hanya dapat
-                                melihat-lihat katalog menu kami.</span>
-                        </p>
-                    </div>
-
-                    <button type="button" onclick="closeStoreClosedBannerManual()"
-                        class="absolute top-2 right-2 w-6 h-6 rounded-full flex items-center justify-center text-[#E5252A] hover:bg-red-50 active:scale-90 transition select-none cursor-pointer"
-                        title="Tutup Pemberitahuan">
-                        <i class="fa-solid fa-xmark text-xs font-bold"></i>
-                    </button>
-                </div>
-
-                <!-- Banner Peringatan Sticky Saat Kuota Promo Habis -->
-                <div id="quotaExceededBanner"
-                    class="hidden p-3 bg-amber-50/90 border border-amber-200/80 text-amber-900 text-xs rounded-[20px] flex items-start gap-2.5 shadow-md shadow-amber-100/50 animate-fade-in">
-                    <i class="fa-solid fa-bullhorn text-amber-600 text-sm mt-0.5 flex-shrink-0"></i>
-                    <span class="leading-relaxed font-semibold">Kuota promo diskon hari ini telah terpenuhi. Seluruh
-                        pemesanan saat ini berlaku Harga Normal.</span>
-                </div>
-            </div>
-
-            <!-- SEKSI SLIDER 1: LAGI DISKON (FRAMELESS EDITORIAL A1) -->
-            <div id="section-SLD-PRM">
-                <div id="promoSliderContainer" class="hidden px-6 py-4 relative z-10 space-y-4">
-                    <!-- Rendered dynamically via js_sliders.html -->
-                </div>
-            </div>
-
-            <!-- SEKSI SLIDER 2: FAVORIT PELANGGAN (FRAMELESS EDITORIAL B1) -->
-            <div id="section-SLD-BST">
-                <div id="bestSellerSliderContainer" class="hidden px-6 py-4 relative z-10 space-y-4">
-                    <!-- Rendered dynamically via js_sliders.html -->
-                </div>
-            </div>
-
-            <main class="flex-1 px-6 pt-4 pb-8 relative z-10">
-                <!-- HEADER UTAMA DAFTAR MENU (EDITORIAL PREMIUM C1) -->
-                <div id="mainMenuHeaderContainer" class="mb-5 transition-all">
-                    <div
-                        class="relative bg-[#F4F7F5] border border-emerald-200/80 rounded-[32px] p-5 shadow-2xs overflow-hidden">
-
-                        <svg class="w-28 h-28 text-[#2E6F40]/25 absolute bottom-0 right-1 stroke-current fill-none stroke-[1.2] pointer-events-none"
-                            viewBox="0 0 100 100">
-                            <path d="M 85,90 C 70,60 55,40 85,15" stroke-width="1.5" stroke-linecap="round" />
-                            <path d="M 72,62 C 60,55 58,42 70,48 Z" fill="none" stroke-width="1.2" />
-                            <path d="M 76,50 C 88,42 86,30 75,38 Z" fill="none" stroke-width="1.2" />
-                            <path d="M 79,35 C 68,28 68,16 78,22 Z" fill="none" stroke-width="1.2" />
-                            <path d="M 83,22 C 92,15 90,5 82,12 Z" fill="none" stroke-width="1.2" />
-                            <path d="M 52,25 Q 52,32 58,32 Q 52,32 52,39 Q 52,32 46,32 Q 52,32 52,25 Z"
-                                fill="currentColor" stroke="none" opacity="0.8" />
-                            <path d="M 38,48 Q 38,53 43,53 Q 38,53 38,58 Q 38,53 33,53 Q 38,53 38,48 Z"
-                                fill="currentColor" stroke="none" opacity="0.6" />
-                            <circle cx="48" cy="68" r="2" fill="currentColor" opacity="0.5" />
-                        </svg>
-
-                        <div class="flex items-center gap-4 relative z-10">
-                            <div
-                                class="w-16 h-16 rounded-full bg-[#2E6F40] border-2 border-emerald-700/30 flex items-center justify-center text-white shadow-md flex-shrink-0 animate-pulse-glow">
-                                <svg viewBox="0 0 100 100" class="w-10 h-10 fill-none stroke-white stroke-[3]">
-                                    <path d="M 40,22 Q 36,14 40,6 M 50,20 Q 46,10 50,2 M 60,22 Q 56,14 60,6"
-                                        stroke-width="4" stroke-linecap="round" />
-                                    <path d="M 22,35 C 22,25 78,25 78,35 L 78,72 C 78,80 22,80 22,72 Z" fill="none"
-                                        stroke-width="3.5" />
-                                    <path d="M 22,52 L 78,52" stroke-width="3" />
-                                    <path d="M 42,26 C 42,20 58,26 58,26" stroke-width="4" stroke-linecap="round" />
-                                </svg>
-                            </div>
-
-                            <div class="space-y-1 min-w-0 flex-1">
-                                <h3 id="currentCategoryTitle"
-                                    class="font-serif-editorial font-bold text-[24px] min-[375px]:text-[26px] text-[#1B2E23] leading-tight tracking-tight">
-                                    Daftar Menu</h3>
-                                <p id="currentCategorySubTitle"
-                                    class="text-[11.5px] text-[#5A6F62] font-semibold leading-none">Pilihan Sajian
-                                    Dimsum Premium</p>
-
-                                <div class="pt-1.5">
-                                    <span id="itemsCountBadge"
-                                        class="inline-flex items-center px-3 py-1 rounded-full bg-emerald-50/90 border border-emerald-200/80 text-[#2E6F40] text-[10.5px] font-bold shadow-2xs">
-                                        0 Menu
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                <div id="menuFeedContainer" class="space-y-8"></div>
-
-                <div id="skeletonLoader" class="hidden space-y-4 mt-2">
-                    <div class="animate-pulse bg-white border border-emerald-100 rounded-2xl p-4 flex gap-4 h-32">
-                        <div class="w-24 h-24 bg-slate-100 rounded-xl"></div>
-                        <div class="flex-1 space-y-2">
-                            <div class="h-4 bg-slate-100 rounded w-2/3"></div>
-                            <div class="h-3 bg-slate-100 rounded w-full"></div>
-                            <div class="h-4 bg-slate-100 rounded w-1/4 mt-4"></div>
-                        </div>
-                    </div>
-                </div>
-                <div id="infiniteScrollSentinel" class="h-4 w-full"></div>
-            </main>
-
-            <!-- ============================================================ -->
-            <!-- FOOTER STRUKTUR BARU: SOFT MATCHA (CLEAN & SLEEK)           -->
-            <!-- ============================================================ -->
-            <footer id="softMatchaFooter" class="mt-4 pt-3 flex flex-col items-center bg-[#F4F7F5] relative z-10">
-
-                <!-- 1. TOMBOL KEMBALI KE ATAS (PILL BUTTON) -->
-                <div class="flex justify-center -mb-4 relative z-20">
-                    <button type="button" onclick="scrollToTop()"
-                        class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white border border-slate-200/80 text-[#2E6F40] text-xs font-extrabold shadow-sm hover:bg-emerald-50 active:scale-95 transition-all">
-                        <i class="fa-solid fa-arrow-up text-[10px]"></i>
-                        <span>Kembali ke atas</span>
-                    </button>
-                </div>
-
-                <!-- FOOTER MAIN CARD CONTAINER -->
-                <div class="w-full bg-[#F4F7F5] pt-9 pb-6 px-6 flex flex-col items-center text-center space-y-4">
-
-                    <!-- SEKSI 1: ALAMAT TOKO & GOOGLE MAPS -->
-                    <div class="w-full text-center space-y-3 pt-1 flex flex-col items-center">
-
-                        <!-- TOP FLOATING PIN BADGE & WINGS -->
-                        <div class="relative w-full flex items-center justify-center">
-                            <!-- Left Wing Line -->
-                            <div class="flex-1 h-[1.5px] bg-[#CDE1D4]/80"></div>
-
-                            <!-- Center Circle with Halo & Sparkles -->
-                            <div class="relative mx-3 flex items-center justify-center">
-                                <!-- Sparkle Top Left -->
-                                <span class="absolute -top-1 -left-2 text-[11px] text-[#6FA480]">✦</span>
-                                <!-- Sparkle Top Right -->
-                                <span class="absolute -top-0.5 -right-2.5 text-[9px] text-[#6FA480]">✦</span>
-
-                                <!-- Circle Halo -->
-                                <div
-                                    class="w-16 h-16 rounded-full bg-[#E6EFE9] flex items-center justify-center shadow-xs border border-emerald-100/60">
-                                    <div
-                                        class="w-10 h-10 rounded-full bg-[#255B34] flex items-center justify-center text-white text-lg shadow-sm">
-                                        <i class="fa-solid fa-location-dot"></i>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Right Wing Line -->
-                            <div class="flex-1 h-[1.5px] bg-[#CDE1D4]/80"></div>
-                        </div>
-
-                        <!-- TITLE "ALAMAT" & UNDERLINE ACCENT -->
-                        <div class="flex flex-col items-center space-y-1">
-                            <h4 class="font-sans font-black text-sm text-[#255B34] tracking-wider uppercase">
-                                LOKASI KAMI
-                            </h4>
-                        </div>
-
-                        <!-- STORE NAME & ADDRESS LINES (CENTER ALIGNED) -->
-                        <div class="space-y-1 text-xs text-[#1A2E22] pt-0.5">
-                            <h5 class="font-extrabold text-[13.5px] text-[#1A2E22] tracking-tight leading-snug">
-                                D'Masakin Dimsum by Mama Andra
-                            </h5>
-                            <div class="text-[11.5px] text-[#5A6F62] leading-relaxed space-y-0.5 font-medium">
-                                <p>Cluster Udayana Blok UU20 RT.03/020 Bumi Indah</p>
-                                <p>Desa Sukamantri, Kec. Pasar Kemis</p>
-                                <p>Kab. Tangerang, Banten</p>
-                            </div>
-                        </div>
-
-                        <!-- SOLID GREEN CAPSULE BUTTON "Buka Lokasi di Google Maps" -->
-                        <div class="w-full pt-1.5">
-                            <a href="https://maps.app.goo.gl/oS9tVrS7U78ERqcG7"
-                                onclick="openExternalUrl('https://maps.app.goo.gl/oS9tVrS7U78ERqcG7', event); return false;"
-                                class="w-full inline-flex items-center justify-between px-5 py-3 rounded-full bg-[#255B34] hover:bg-[#1F4A2B] text-white transition-all text-xs font-bold active:scale-95 shadow-md group cursor-pointer">
-                                <div
-                                    class="w-6 h-6 rounded-full bg-white/20 flex items-center justify-center text-white text-xs flex-shrink-0">
-                                    <i class="fa-solid fa-location-dot"></i>
-                                </div>
-                                <span class="flex-1 text-center font-extrabold tracking-wide text-[12px] text-white">
-                                    Buka Lokasi di Google Maps
-                                </span>
-                                <i
-                                    class="fa-solid fa-arrow-up-right-from-square text-xs text-white/90 flex-shrink-0 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
-                            </a>
-                        </div>
-
-                    </div>
-
-                    <!-- PEMBATAS GARIS PUTUS-PUTUS 1 -->
-                    <div class="dashed-matcha !my-1"></div>
-
-                    <!-- SEKSI 2: INFORMASI (GRID 2 KOLOM 6 TOMBOL DENGAN TEKS RATA KIRI SEJAJAR) -->
-                    <div class="w-full text-left space-y-2.5">
-                        <div class="flex items-center justify-between">
-                            <div
-                                class="flex items-center gap-2 text-[#2E6F40] text-xs font-black uppercase tracking-wider">
-                                <i class="fa-solid fa-circle-info text-sm"></i>
-                                <span>INFORMASI</span>
-                            </div>
-                            <span class="text-[9px] text-[#5A6F62] font-semibold">Ketuk untuk detail</span>
-                        </div>
-
-                        <div class="grid grid-cols-2 gap-2">
-                            <!-- Tombol 1: Tentang Kami -->
-                            <button type="button" onclick="openInfoModal('tentang')"
-                                class="p-2.5 bg-white border border-slate-200/80 hover:border-emerald-300 rounded-2xl flex items-center gap-2 text-[#1A2E22] text-xs font-bold shadow-2xs hover:bg-emerald-50/40 transition active:scale-95 text-left w-full">
-                                <div
-                                    class="w-5 h-5 flex items-center justify-center flex-shrink-0 text-[#2E6F40] text-xs">
-                                    <i class="fa-solid fa-store"></i>
-                                </div>
-                                <span class="truncate text-[11px] text-left flex-1">Tentang Kami</span>
-                            </button>
-
-                            <!-- Tombol 2: FAQ -->
-                            <button type="button" onclick="openInfoModal('faq')"
-                                class="p-2.5 bg-white border border-slate-200/80 hover:border-emerald-300 rounded-2xl flex items-center gap-2 text-[#1A2E22] text-xs font-bold shadow-2xs hover:bg-emerald-50/40 transition active:scale-95 text-left w-full">
-                                <div
-                                    class="w-5 h-5 flex items-center justify-center flex-shrink-0 text-[#2E6F40] text-xs">
-                                    <i class="fa-solid fa-circle-question"></i>
-                                </div>
-                                <span class="truncate text-[11px] text-left flex-1">FAQ</span>
-                            </button>
-
-                            <!-- Tombol 3: Cara Pemesanan -->
-                            <button type="button" onclick="openInfoModal('cara_pesan')"
-                                class="p-2.5 bg-white border border-slate-200/80 hover:border-emerald-300 rounded-2xl flex items-center gap-2 text-[#1A2E22] text-xs font-bold shadow-2xs hover:bg-emerald-50/40 transition active:scale-95 text-left w-full">
-                                <div
-                                    class="w-5 h-5 flex items-center justify-center flex-shrink-0 text-[#2E6F40] text-xs">
-                                    <i class="fa-solid fa-file-lines"></i>
-                                </div>
-                                <span class="truncate text-[11px] text-left flex-1">Cara Pemesanan</span>
-                            </button>
-
-                            <!-- Tombol 4: Ulasan Google (Format Bersih Rata Kiri) -->
-                            <button type="button" onclick="openInfoModal('ulasan')"
-                                class="p-2.5 bg-white border border-slate-200/80 hover:border-amber-300 rounded-2xl flex items-center gap-2 text-[#1A2E22] text-xs font-bold shadow-2xs hover:bg-amber-50/50 transition active:scale-95 text-left w-full">
-                                <div
-                                    class="w-5 h-5 flex items-center justify-center flex-shrink-0 text-amber-500 text-xs">
-                                    <i class="fa-solid fa-star"></i>
-                                </div>
-                                <span class="truncate text-[11px] text-left flex-1">Ulasan Google</span>
-                            </button>
-
-                            <!-- Tombol 5: Syarat & Ketentuan (Ikon Shield-Check) -->
-                            <button type="button" onclick="openInfoModal('syarat')"
-                                class="p-2.5 bg-white border border-slate-200/80 hover:border-emerald-300 rounded-2xl flex items-center gap-2 text-[#1A2E22] text-xs font-bold shadow-2xs hover:bg-emerald-50/40 transition active:scale-95 text-left w-full">
-                                <div class="w-5 h-5 flex items-center justify-center flex-shrink-0 text-[#2E6F40]">
-                                    <svg class="w-3.5 h-3.5 text-[#2E6F40]" viewBox="0 0 24 24" fill="none"
-                                        stroke="currentColor" stroke-width="2.3" stroke-linecap="round"
-                                        stroke-linejoin="round">
-                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                                        <path d="m9 12 2 2 4-4" />
-                                    </svg>
-                                </div>
-                                <span class="truncate text-[11px] text-left flex-1">Syarat &amp; Ketentuan</span>
-                            </button>
-
-                            <!-- Tombol 6: Kebijakan Privasi (Ikon Lock) -->
-                            <button type="button" onclick="openInfoModal('privasi')"
-                                class="p-2.5 bg-white border border-slate-200/80 hover:border-emerald-300 rounded-2xl flex items-center gap-2 text-[#1A2E22] text-xs font-bold shadow-2xs hover:bg-emerald-50/40 transition active:scale-95 text-left w-full">
-                                <div
-                                    class="w-5 h-5 flex items-center justify-center flex-shrink-0 text-[#2E6F40] text-xs">
-                                    <i class="fa-solid fa-lock"></i>
-                                </div>
-                                <span class="truncate text-[11px] text-left flex-1">Kebijakan Privasi</span>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- PEMBATAS GARIS PUTUS-PUTUS 2 -->
-                    <div class="dashed-matcha !my-1"></div>
-
-                    <!-- SEKSI 3: TETAP TERHUBUNG (SOCIAL MEDIA CHANNELS) -->
-                    <div class="w-full text-left space-y-3">
-                        <div class="flex items-center gap-2 text-[#2E6F40] text-xs font-black uppercase tracking-wider">
-                            <i class="fa-solid fa-users text-sm"></i>
-                            <span>MEDIA SOSIAL & KONTAK</span>
-                        </div>
-
-                        <div class="flex items-center justify-around py-1">
-                            <!-- WhatsApp -->
-                            <a href="https://wa.me/6281295734174"
-                                onclick="openExternalUrl('https://wa.me/6281295734174', event); return false;"
-                                class="flex flex-col items-center gap-1.5 group cursor-pointer">
-                                <div
-                                    class="w-12 h-12 rounded-full bg-white border border-emerald-200 flex items-center justify-center text-[#2E6F40] text-xl shadow-2xs group-hover:bg-[#2E6F40] group-hover:text-white transition-all active:scale-90">
-                                    <i class="fa-brands fa-whatsapp"></i>
-                                </div>
-                                <span class="text-[10.5px] font-bold text-[#1A2E22]">WhatsApp</span>
-                            </a>
-
-                            <!-- Instagram -->
-                            <a href="https://www.instagram.com/dmasakindimsum/"
-                                onclick="openExternalUrl('https://www.instagram.com/dmasakindimsum/', event); return false;"
-                                class="flex flex-col items-center gap-1.5 group cursor-pointer">
-                                <div
-                                    class="w-12 h-12 rounded-full bg-white border border-emerald-200 flex items-center justify-center text-[#2E6F40] text-xl shadow-2xs group-hover:bg-[#2E6F40] group-hover:text-white transition-all active:scale-90">
-                                    <i class="fa-brands fa-instagram"></i>
-                                </div>
-                                <span class="text-[10.5px] font-bold text-[#1A2E22]">Instagram</span>
-                            </a>
-
-                            <!-- TikTok -->
-                            <a href="https://www.tiktok.com/@dmasakindimsum"
-                                onclick="openExternalUrl('https://www.tiktok.com/@dmasakindimsum', event); return false;"
-                                class="flex flex-col items-center gap-1.5 group cursor-pointer">
-                                <div
-                                    class="w-12 h-12 rounded-full bg-white border border-emerald-200 flex items-center justify-center text-[#2E6F40] text-xl shadow-2xs group-hover:bg-[#2E6F40] group-hover:text-white transition-all active:scale-90">
-                                    <i class="fa-brands fa-tiktok"></i>
-                                </div>
-                                <span class="text-[10.5px] font-bold text-[#1A2E22]">TikTok</span>
-                            </a>
-                        </div>
-                    </div>
-
-                </div>
-
-                <!-- 4. COPYRIGHT BOTTOM STRIP -->
-                <div
-                    class="w-full bg-[#E6EFE9] py-4 px-6 text-center border-t border-emerald-200/60 text-[10.5px] text-[#5A6F62] space-y-0.5">
-                    <p class="font-bold text-[#1A2E22]">&copy; 2026 D'Masakin Dimsum by Mama Andra</p>
-                    <p class="font-medium">Crafted by <span class="text-[#2E6F40] font-bold">Aryatama</span></p>
-                </div>
-
-            </footer>
-        </div>
-
-        <!-- STICKY CART BAR -->
-        <div id="cartStickyBar"
-            class="hidden absolute bottom-6 left-6 right-6 z-30 bg-gradient-to-r from-[#2E6F40] to-emerald-700 rounded-[22px] p-4 flex items-center justify-between shadow-[0_10px_30px_rgba(46,111,64,0.15)] animate-bounce-subtle cursor-pointer select-none"
-            onclick="openCartModal()">
-            <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-white text-lg">
-                    <i class="fa-solid fa-basket-shopping"></i>
-                </div>
-                <div>
-                    <span id="cartStickyQty"
-                        class="text-xs font-bold bg-[#FFFFFF] text-[#2E6F40] px-2 py-0.5 rounded-full mr-1.5 font-sans">0</span>
-                    <span class="text-xs font-bold text-white tracking-wide">Item di Keranjang</span>
-                    <p id="cartStickyTotal" class="text-sm font-black text-white mt-0.5 font-display">Rp 0</p>
-                </div>
-            </div>
-            <div
-                class="flex items-center gap-1.5 text-xs font-bold text-white uppercase tracking-wider bg-black/15 px-3.5 py-2 rounded-xl border border-white/10">
-                <span>Detail</span>
-                <i class="fa-solid fa-arrow-right text-[10px]"></i>
-            </div>
-        </div>
+        <a href="https://wa.me/6281295734174?text=Halo%20Admin%20Dimsum%20Mama%20Andra,%20saya%20ingin%20memesan%20dimsum" target="_blank" rel="noopener noreferrer" class="btn-wa-direct">
+          <i class="fa-brands fa-whatsapp" style="font-size:14px;"></i>
+          <span>Pesan via WhatsApp</span>
+        </a>
+      </div>
     </div>
 
-    <?!= include('components_client'); ?>
-    <?!= include('components_admin'); ?>
+    <p class="ios-footer-copy">
+      D'Masakin Dimsum by Mama Andra &bull; 2026
+    </p>
+  </div>
 
-    <!-- MODUL DATASET OFFLINE FALLBACK (TERPISAH MANDIRI) -->
-    <?!= include('data_mock'); ?>
+  <!-- ========================================================== -->
+  <!-- 6. ACCESSIBLE SEMANTIC CRAWLER LAYER (GOOGLEBOT ONLY)      -->
+  <!-- ========================================================== -->
+  <main id="crawlerSemanticContainer" class="crawler-semantic-layer" aria-hidden="true">
+    <header>
+      <h1>D'Masakin Dimsum by Mama Andra - Dimsum Mentai, Wonton &amp; Frozen Pasar Kemis Tangerang</h1>
+      <p>
+        Selamat datang di website resmi D'Masakin Dimsum by Mama Andra (Dimsum Mama Andra / Dmasakin Dimsum). Menyajikan aneka sajian dimsum ayam premium lezat, dimsum mentai tobiko bakar gurih, dimsum goreng isi keju lumer renyah, wonton chili oil khas dapur Mama Andra, wonton kuah creamy, kreasi unik Cake Dimsum &amp; Buket Dimsum perayaan, serta dimsum frozen higienis tanpa bahan pengawet di Pasar Kemis, Tangerang.
+      </p>
+    </header>
 
-    <!-- MODUL UTAMA UTILITAS SISTEM (PURE CORE ENGINE) -->
-    <?!= include('js_core_utils'); ?>
+    <section>
+      <h2>Pilihan Menu Dimsum Populer</h2>
+      <ul>
+        <li>
+          <h3>Dimsum Kukus Klasik (Dimsum Original)</h3>
+          <p>Dimsum kukus lembut dengan komposisi olahan daging ayam melimpah. Disajikan hangat lengkap dengan racikan Chili Oil gurih pedas dan Saus Asam Manis khas Mama Andra.</p>
+        </li>
+        <li>
+          <h3>Dimsum Mentai Tobiko Premium</h3>
+          <p>Dimsum bakar dengan siraman saus mentai gurih berlimpah, taburan tobiko premium, dan lelehan keju. Bebas pilih atau mix topping Mentai, Tartar, dan Keju tanpa biaya tambahan.</p>
+        </li>
+        <li>
+          <h3>Dimsum Goreng Isi Keju Lumer</h3>
+          <p>Garing renyah di luar, empuk dan padat isian daging di dalam dengan sensasi kejutan keju lumer yang gurih.</p>
+        </li>
+        <li>
+          <h3>Wonton Chili Oil &amp; Wonton Kuah Creamy</h3>
+          <p>Wonton lembut daging ayam pilihan dengan balutan bumbu chili oil pedas manis atau kuah kaldu creamy yang gurih segar.</p>
+        </li>
+        <li>
+          <h3>Cake Dimsum &amp; Buket Dimsum Perayaan</h3>
+          <p>Alternatif kue ulang tahun unik, wisuda, dan arisan yang cantik, lezat, serta berkesan (Pemesanan H-5).</p>
+        </li>
+        <li>
+          <h3>Dimsum Frozen Higienis Siap Masak</h3>
+          <p>Persediaan dimsum beku higienis untuk keluarga di rumah, tahan hingga 1 bulan di freezer tanpa bahan pengawet kimia.</p>
+        </li>
+      </ul>
+    </section>
 
-    <!-- MODUL PRELOADER & ANIMASI STORYTELLING PEMBUKA -->
-    <?!= include('js_preloader'); ?>
+    <section>
+      <h2>Lokasi Dapur &amp; Layanan Pengiriman</h2>
+      <p><strong>Alamat:</strong> Cluster Udayana Blok UU20 RT.03/020, Perumahan Bumi Indah, Desa Sukamantri, Kecamatan Pasar Kemis, Kabupaten Tangerang, Banten 15560.</p>
+      <p><strong>Area Layanan:</strong> Pasar Kemis, Bumi Indah, Sukamantri, Rajeg, Cikupa, Kuta Jaya, Sindang Jaya, dan seluruh area Tangerang.</p>
+      <p><strong>Jam Buka:</strong> Setiap hari pukul 09:00 &ndash; 17:00 WIB.</p>
+      <p><strong>Pemesanan WhatsApp:</strong> +62 812-9573-4174</p>
+      <p><strong>Google Maps:</strong> Rating 5.0 Bintang dari 61 Ulasan Terverifikasi.</p>
+    </section>
+  </main>
 
-    <!-- MODUL ULASAN GOOGLE 100% ASLI & PAGINASI 6 HALAMAN -->
-    <?!= include('js_reviews'); ?>
-
-    <!-- MODUL PUSAT INFORMASI FOOTER, PANDUAN BELANJA & FAQ INTERAKTIF -->
-    <?!= include('js_info_modals'); ?>
-
-    <!-- MODUL SINKRONISASI DATA SERVER & REALTIME ENGINE -->
-    <?!= include('js_sync_api'); ?>
-    <?!= include('js_menu_feed'); ?>
-    <?!= include('js_sliders'); ?>
-    <?!= include('js_customization'); ?>
-    <?!= include('js_cart_checkout'); ?>
-    <?!= include('js_admin'); ?>
-    <?!= include('js_admin_catalog'); ?>
-    <?!= include('js_admin_offline'); ?>
-    <?!= include('js_admin_penjualan'); ?>
-    <?!= include('js_admin_invoices'); ?>
-    <?!= include('js_admin_hpp'); ?>
-
-    <div id="printableInvoiceContainer" class="hidden">
-        <!-- Dynamic Receipt Content rendered via js_admin_invoices.html -->
+  <noscript>
+    <div style="padding: 24px; text-align: center; font-family: sans-serif; background: #F4F7F5; color: #1A2E22; position: relative; z-index: 20;">
+      <h2>D'Masakin Dimsum by Mama Andra</h2>
+      <p>Pesan Dimsum Kukus, Dimsum Mentai, Dimsum Goreng Isi Keju Lumer, Wonton, Cake Dimsum &amp; Buket Dimsum, serta Frozen Dimsum di Pasar Kemis Tangerang.</p>
+      <p><a href="https://wa.me/6281295734174?text=Halo%20Admin%20Dimsum%20Mama%20Andra,%20saya%20ingin%20memesan%20dimsum" style="color: #2E6F40; font-weight: bold;">Pesan Langsung via WhatsApp (+62 812-9573-4174)</a></p>
     </div>
+  </noscript>
 
-    <script>
-        // OPTIMASI 2: Jika dibuka di dalam frame induk (mama-andra.my.id), sembunyikan preloader kedua agar hanya ada 1 Loading Screen
-        try {
-            if (window.self !== window.top) {
-                var innerLoader = document.getElementById("premiumLoaderScreen");
-                if (innerLoader) innerLoader.style.display = "none";
-            }
-        } catch (eFrame) { }
+  <!-- ========================================================== -->
+  <!-- 7. IFRAME WRAPPER UTAMA                                    -->
+  <!-- ========================================================== -->
+  <iframe 
+    id="gasFrame"
+    src="about:blank" 
+    title="Katalog Menu Online D'Masakin Dimsum by Mama Andra"
+    allow="geolocation; microphone; camera; clipboard-read; clipboard-write; web-share"
+    sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation allow-modals allow-downloads">
+  </iframe>
 
-        // URL Web App Resmi dari Server Deployment & Paket Data Inisialisasi Langsung (Optimasi 1)
-        window.currentWebAppUrl = "<?= (typeof ScriptApp !== 'undefined') ? ScriptApp.getService().getUrl() : '' ?>";
-        try {
-            window.__SERVER_INLINE_INITIAL_DATA__ = <?!= (typeof inlineInitialDataJson !== 'undefined' && inlineInitialDataJson) ? inlineInitialDataJson : 'null' ?>;
-        } catch (eInline) {
-            window.__SERVER_INLINE_INITIAL_DATA__ = null;
+  <!-- ========================================================== -->
+  <!-- 8. ULTRA-FAST PARALLEL ENGINE & EARLY ROUTER               -->
+  <!-- ========================================================== -->
+  <script>
+    const frame = document.getElementById('gasFrame');
+    const preloader = document.getElementById('preloader');
+    const progressBar = document.getElementById('loaderProgressBar');
+    const statusTextEl = document.getElementById('loaderStatusText');
+    let hasFrameLoadedOnce = false;
+    let progressInterval = null;
+    let currentProgress = 15;
+    let statusTimers = [];
+
+    // URL Web App Google Apps Script: Utama (Default Pembeli Asli) vs Uji Coba (Aktif Hanya Jika ?test=1 atau ?ujicoba=1)
+    const MAIN_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbx2HjWKb8_HPzY7kJY7uH_0xDXXk2w4i9o9QVDvFGBbwdoaldx4KFcaYZ-7m0i6BX2y6w/exec";
+    const TEST_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbzsiy5rpMH0xn6KwEqPeDOCxOyh4Mw_PlbE0IBtj9ipxpgSdYBatWK8U9uYDnrCcGUG/exec";
+    const queryParams = window.location.search || "";
+    const isTestMode = /(?:\?|&)(?:test|ujicoba)=1(?:&|$)/i.test(queryParams);
+    const baseUrl = isTestMode ? TEST_WEBAPP_URL : MAIN_WEBAPP_URL;
+
+    function startTopPreloaderAnimation() {
+      stopTopPreloaderAnimation();
+      currentProgress = 15;
+      if (progressBar) {
+        progressBar.style.transition = 'width 0.15s cubic-bezier(0.2, 0.8, 0.4, 1)';
+        progressBar.style.width = currentProgress + '%';
+      }
+      const slowActionsEl = document.getElementById('loaderSlowActions');
+      if (slowActionsEl) slowActionsEl.classList.add('hidden');
+
+      const setStatus = function(txt) {
+        if (!statusTextEl) return;
+        statusTextEl.style.opacity = '0';
+        setTimeout(function() {
+          statusTextEl.innerText = txt;
+          statusTextEl.style.opacity = '1';
+        }, 140);
+      };
+
+      if (statusTextEl) statusTextEl.innerText = "Menghubungkan ke Dapur...";
+
+      statusTimers.push(setTimeout(function() { setStatus("Memuat Varian Dimsum..."); }, 1000));
+      statusTimers.push(setTimeout(function() { setStatus("Menyiapkan Promo & Voucher..."); }, 2100));
+      statusTimers.push(setTimeout(function() { setStatus("Menyajikan Menu untuk Anda..."); }, 3400));
+
+      // Tahap 2: Koneksi pengguna agak lambat (5.5 detik) -> Beri informasi tanpa menutup layar ke putih kosong
+      statusTimers.push(setTimeout(function() {
+        if (!hasFrameLoadedOnce) {
+          setStatus("Koneksi agak lambat, tetap menyiapkan menu...");
         }
+      }, 5500));
 
-        function copyCurrentWebUrl() {
-            const currentUrl = window.location.href;
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(currentUrl).then(() => {
-                    if (typeof showToast === "function") showToast("Tautan Disalin", "Tautan web berhasil disalin. Buka Chrome/Safari lalu tempel tautan.", "success");
-                }).catch(() => fallbackCopyUrl(currentUrl));
-            } else {
-                fallbackCopyUrl(currentUrl);
-            }
+      // Tahap 3: Koneksi pengguna bermasalah / macet (>10 detik) -> Munculkan tombol Muat Ulang & WhatsApp
+      statusTimers.push(setTimeout(function() {
+        if (!hasFrameLoadedOnce) {
+          setStatus("Koneksi internet lambat, masih memuat...");
+          if (slowActionsEl) slowActionsEl.classList.remove('hidden');
         }
+      }, 10000));
 
-        function fallbackCopyUrl(text) {
-            const ta = document.createElement("textarea");
-            ta.value = text;
-            ta.style.position = "fixed";
-            ta.style.left = "0";
-            ta.style.top = "0";
-            document.body.appendChild(ta);
-            ta.focus();
-            ta.select();
-            try {
-                document.execCommand('copy');
-                if (typeof showToast === "function") showToast("Tautan Disalin", "Tautan web berhasil disalin. Buka Chrome/Safari lalu tempel tautan.", "success");
-            } catch (e) {
-                if (typeof showToast === "function") showToast("Gagal Menyalin", "Silakan salin tautan manual dari menu titik tiga.", "error");
-            }
-            document.body.removeChild(ta);
-        }
+      progressInterval = setInterval(function() {
+        if (currentProgress < 50) currentProgress += 2.8;
+        else if (currentProgress < 78) currentProgress += 1.4;
+        else if (currentProgress < 95) currentProgress += (95 - currentProgress) * 0.05 + 0.05;
+        if (progressBar) progressBar.style.width = Math.min(95, currentProgress) + '%';
+      }, 80);
+    }
 
-        function dismissInstagramBanner() {
-            const banner = document.getElementById("instagramWebViewBanner");
-            if (banner) banner.classList.add("hidden");
-        }
+    function reloadCatalogFrame() {
+      hasFrameLoadedOnce = false;
+      startTopPreloaderAnimation();
+      const cacheBuster = (queryParams ? queryParams + "&" : "?") + "_t=" + Date.now();
+      frame.src = baseUrl + cacheBuster;
+    }
 
-        function continueToCatalogFromIosGuide() {
-            const guide = document.getElementById("iosInstagramGuideScreen");
-            const arrow = document.getElementById("iosFloatingArrowGuide");
-            if (guide) guide.classList.add("hidden");
-            if (arrow) arrow.classList.add("hidden");
-            if (typeof showToast === "function") {
-                showToast("Mode Instagram", "Menampilkan katalog. Buka di Safari/Chrome jika ingin mengunduh Nota PDF.", "info");
-            }
-        }
+    function stopTopPreloaderAnimation() {
+      if (progressInterval) {
+        clearInterval(progressInterval);
+        progressInterval = null;
+      }
+      statusTimers.forEach(function(t) { clearTimeout(t); });
+      statusTimers = [];
+    }
 
-        document.addEventListener("DOMContentLoaded", function () {
-            try {
-                const ua = navigator.userAgent || navigator.vendor || window.opera || "";
-                const isInstagram = /Instagram|FB_IAB|FBAV|FBAN/i.test(ua);
-                const isIos = /iPhone|iPad|iPod/i.test(ua);
+    /**
+     * Menghilangkan layar preloader tunggal tepat saat katalog siap (APP_READY)
+     */
+    function hidePreloader() {
+      stopTopPreloaderAnimation();
+      if (progressBar) {
+        progressBar.style.transition = 'width 0.12s ease-out';
+        progressBar.style.width = '100%';
+      }
+      if (preloader && preloader.style.display !== 'none') {
+        setTimeout(function() {
+          preloader.style.opacity = '0';
+          preloader.style.pointerEvents = 'none';
+          setTimeout(function() {
+            preloader.style.display = 'none';
+          }, 220);
+        }, 80);
+      }
+    }
 
-                if (isInstagram) {
-                    if (isIos) {
-                        const iosGuide = document.getElementById("iosInstagramGuideScreen");
-                        const iosArrow = document.getElementById("iosFloatingArrowGuide");
-                        if (iosGuide) iosGuide.classList.remove("hidden");
-                        if (iosArrow) iosArrow.classList.remove("hidden");
-                    } else {
-                        const banner = document.getElementById("instagramWebViewBanner");
-                        const btn = document.getElementById("instaBannerActionBtn");
-                        const text = document.getElementById("instaBannerText");
+    /**
+     * Menyalin tautan situs ke clipboard pengguna dengan feedback visual
+     */
+    function copyWebsiteLink() {
+      const currentUrl = window.location.href;
+      const textBtn = document.getElementById('btnCopyLinkText');
 
-                        if (banner) banner.classList.remove("hidden");
-                        if (btn) {
-                            btn.innerText = "BUKA DI CHROME";
-                            btn.setAttribute("onclick", "openAndroidChromeIntent()");
-                        }
-                        if (text) text.innerText = "Buka di Chrome untuk fitur & Nota PDF terbaik.";
-                    }
-                }
-            } catch (e) {
-                console.warn("Gagal mendeteksi WebView Instagram:", e);
-            }
+      const setSuccess = () => {
+        if (textBtn) textBtn.innerText = "✓ Link Disalin! Tempel di Safari";
+        setTimeout(() => {
+          if (textBtn) textBtn.innerText = "Salin Link Menu";
+        }, 3000);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(currentUrl).then(setSuccess).catch(() => {
+          fallbackCopy(currentUrl, setSuccess);
         });
-    </script>
-</body>
+      } else {
+        fallbackCopy(currentUrl, setSuccess);
+      }
+    }
 
+    function fallbackCopy(text, callback) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.top = "0";
+      ta.style.left = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand('copy');
+        if (callback) callback();
+      } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    /**
+     * Memicu pengalihan otomatis ke Google Chrome asli pada Android
+     */
+    function openAndroidChromeIntent() {
+      try {
+        const cleanUrl = window.location.href.replace(/^https?:\/\//, '');
+        const intentUrl = "intent://" + cleanUrl + "#Intent;scheme=https;package=com.android.chrome;end";
+        window.location.href = intentUrl;
+      } catch (e) {
+        console.warn("Gagal membuka Chrome Intent:", e);
+      }
+    }
+
+    function dismissAndroidBanner() {
+      const banner = document.getElementById('androidInstaTopBanner');
+      if (banner) banner.classList.add('hidden');
+    }
+
+    /**
+     * ====================================================================
+     * SMART ENVIRONMENT DETECTOR & EARLY PARALLEL INGESTION
+     * ====================================================================
+     */
+    (function initEnvironmentRouter() {
+      const ua = navigator.userAgent || navigator.vendor || window.opera || "";
+      const isIos = /iPhone|iPad|iPod/i.test(ua);
+      const isAndroid = /Android/i.test(ua);
+      const isInstagram = /Instagram|FB_IAB|FBAV|FBAN/i.test(ua);
+
+      // 1. KONDISI KHUSUS: iOS Instagram (Panduan Cerah & Minimalis Senada Tema WebApp)
+      if (isIos && isInstagram) {
+        hidePreloader();
+
+        const guideScreen = document.getElementById('iosInstagramGuideScreen');
+        const arrowGuide = document.getElementById('iosFloatingArrowGuide');
+        if (guideScreen) guideScreen.classList.remove('hidden');
+        if (arrowGuide) arrowGuide.classList.remove('hidden');
+        return;
+      }
+
+      // 2. KONDISI KHUSUS: Android Instagram
+      if (isAndroid && isInstagram) {
+        const androidBanner = document.getElementById('androidInstaTopBanner');
+        if (androidBanner) androidBanner.classList.remove('hidden');
+      }
+
+      // 3. KONDISI NORMAL (Termasuk Threads iOS, WhatsApp, Safari, Chrome, dll.): Pemuatan Paralel Kilat
+      // Preloader HANYA ditutup saat sinyal APP_READY diterima dari katalog (Anti-Blank White Screen)
+      startTopPreloaderAnimation();
+      frame.src = baseUrl + queryParams;
+    })();
+
+    /**
+     * Penanganan kembalinya pengguna dari tab eksternal (BFCache Restore)
+     */
+    window.addEventListener('pageshow', function(event) {
+      if (hasFrameLoadedOnce || (event && event.persisted)) {
+        hidePreloader();
+      }
+    });
+
+    document.addEventListener('visibilitychange', function() {
+      if (document.visibilityState === 'visible' && hasFrameLoadedOnce) {
+        hidePreloader();
+      }
+    });
+
+    /**
+     * ====================================================================
+     * POSTMESSAGE ESCAPE BRIDGE & ZERO-LATENCY HANDSHAKE
+     * ====================================================================
+     */
+    window.addEventListener('message', function(event) {
+      try {
+        if (!event || !event.data) return;
+
+        // Tangkap sinyal kesiapan aplikasi instan (SWR Handshake) dari Google Apps Script
+        if (event.data.type === 'APP_READY') {
+          hasFrameLoadedOnce = true;
+          hidePreloader();
+        }
+
+        // Tangkap sinyal pembukaan URL eksternal (WhatsApp, Maps, Review, dll.)
+        if (event.data.type === 'OPEN_EXTERNAL_URL' && event.data.url) {
+          const targetUrl = String(event.data.url).trim();
+          if (!targetUrl) return;
+
+          const link = document.createElement('a');
+          link.href = targetUrl;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          document.body.appendChild(link);
+          link.click();
+          
+          setTimeout(function() {
+            try { document.body.removeChild(link); } catch (e) {}
+          }, 350);
+
+          hidePreloader();
+        }
+      } catch (err) {
+        console.warn("Gagal mengeksekusi postMessage dispatcher:", err);
+      }
+    });
+  </script>
+</body>
 </html>
