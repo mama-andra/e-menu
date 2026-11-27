@@ -202,7 +202,7 @@
       background-color: #F4F7F5;
     }
 
-    /* PRELOADER SCREEN ASLI (WHITE CARD + GREEN SPINNER) */
+    /* PRELOADER SCREEN TUNGGAL (OPTIMASI 2: IKON DIMSUM MAMA ANDRA + PROGRESS BAR) */
     #preloader {
       position: fixed;
       top: 0;
@@ -220,48 +220,103 @@
       align-items: center;
       justify-content: center;
       box-sizing: border-box;
-      transition: opacity 0.22s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: opacity 0.24s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.24s cubic-bezier(0.16, 1, 0.3, 1);
       pointer-events: all;
     }
 
     .loader-card {
-      background: rgba(255, 255, 255, 0.95);
-      border: 1px solid rgba(46, 111, 64, 0.15);
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(46, 111, 64, 0.14);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      padding: 28px 24px;
-      border-radius: 28px;
-      box-shadow: 0 15px 35px rgba(46, 111, 64, 0.08);
+      padding: 32px 28px;
+      border-radius: 32px;
+      box-shadow: 0 20px 50px rgba(46, 111, 64, 0.1);
       text-align: center;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 16px;
-      width: 240px;
-      max-width: 85%;
+      gap: 22px;
+      width: 300px;
+      max-width: 88%;
       box-sizing: border-box;
       margin: auto;
     }
 
-    .spinner {
-      width: 48px;
-      height: 48px;
-      border: 4px solid rgba(46, 111, 64, 0.12);
-      border-top: 4px solid #2E6F40;
+    .loader-icon-wrap {
+      position: relative;
+      width: 80px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .loader-dimsum-svg {
+      width: 62px;
+      height: 62px;
+      fill: none;
+      stroke: #2E6F40;
+      stroke-width: 2;
+      filter: drop-shadow(0 0 12px rgba(46, 111, 64, 0.15));
+    }
+
+    .spinner-ring {
+      position: absolute;
+      inset: 0;
+      border: 4px solid transparent;
+      border-top-color: #2E6F40;
+      border-bottom-color: #10B981;
       border-radius: 50%;
-      -webkit-animation: spin 0.9s linear infinite;
-      animation: spin 0.9s linear infinite;
+      -webkit-animation: spin 0.95s linear infinite;
+      animation: spin 0.95s linear infinite;
       box-sizing: border-box;
     }
 
+    .loader-text-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
     .loader-title {
-      font-size: 13px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
       font-weight: 800;
       color: #1A2E22;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.04em;
       margin: 0;
       text-transform: uppercase;
+    }
+
+    .loader-subtitle {
+      font-size: 10px;
+      font-weight: 700;
+      color: #5A6F62;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin: 0;
+      min-height: 15px;
+      transition: opacity 0.16s ease;
+    }
+
+    .loader-progress-track {
+      width: 100%;
+      height: 6px;
+      background-color: #F1F5F9;
+      border: 1px solid #E2E8F0;
+      border-radius: 9999px;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+
+    .loader-progress-bar {
+      height: 100%;
+      width: 15%;
+      background: linear-gradient(90deg, #2E6F40 0%, #34D399 100%);
+      border-radius: 9999px;
+      transition: width 0.15s cubic-bezier(0.2, 0.8, 0.4, 1);
     }
 
     @-webkit-keyframes spin {
@@ -599,12 +654,23 @@
 </head>
 <body>
 
-  <!-- Screen Preloader Terpusat Presisi (White Card + Green Spinner) -->
+  <!-- Screen Preloader Tunggal dengan Progress Bar & Ikon Dimsum Mama Andra (Optimasi 2) -->
   <div id="preloader" aria-live="polite">
     <div class="loader-card">
-      <div class="spinner"></div>
-      <div>
-        <h3 class="loader-title">Memuat Menu Online</h3>
+      <div class="loader-icon-wrap">
+        <svg viewBox="0 0 100 100" class="loader-dimsum-svg">
+          <path d="M43,24 Q39,16 43,8 M50,22 Q46,12 50,4 M57,24 Q53,16 57,8" fill="none" stroke="#2E6F40" stroke-width="4.5" stroke-linecap="round" />
+          <path d="M50,28 C30,28 20,44 20,65 C20,83 32,92 50,92 C68,92 80,83 80,65 C80,44 70,28 50,28 Z" fill="#ffffff" stroke="#2E6F40" stroke-width="3" />
+          <path d="M50,28 Q44,56 36,80 L50,86 Q56,56 64,80 M50,28 Q34,48 24,72 M50,28 Q66,48 76,72" fill="none" stroke="#e2e8f0" stroke-width="3" stroke-linecap="round" />
+        </svg>
+        <div class="spinner-ring"></div>
+      </div>
+      <div class="loader-text-group">
+        <h3 class="loader-title">MAMA ANDRA</h3>
+        <p id="loaderStatusText" class="loader-subtitle">Menghubungkan ke Dapur...</p>
+      </div>
+      <div class="loader-progress-track">
+        <div id="loaderProgressBar" class="loader-progress-bar"></div>
       </div>
     </div>
   </div>
@@ -770,22 +836,72 @@
   <script>
     const frame = document.getElementById('gasFrame');
     const preloader = document.getElementById('preloader');
+    const progressBar = document.getElementById('loaderProgressBar');
+    const statusTextEl = document.getElementById('loaderStatusText');
     let hasFrameLoadedOnce = false;
+    let progressInterval = null;
+    let currentProgress = 15;
+    let statusTimers = [];
 
-    // Base URL Web App Google Apps Script Utama
-    const baseUrl = "https://script.google.com/macros/s/AKfycbx2HjWKb8_HPzY7kJY7uH_0xDXXk2w4i9o9QVDvFGBbwdoaldx4KFcaYZ-7m0i6BX2y6w/exec";
+    // URL Web App Google Apps Script: Utama (Default Pembeli Asli) vs Uji Coba (Aktif Hanya Jika ?test=1 atau ?ujicoba=1)
+    const MAIN_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbx2HjWKb8_HPzY7kJY7uH_0xDXXk2w4i9o9QVDvFGBbwdoaldx4KFcaYZ-7m0i6BX2y6w/exec";
+    const TEST_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbzsiy5rpMH0xn6KwEqPeDOCxOyh4Mw_PlbE0IBtj9ipxpgSdYBatWK8U9uYDnrCcGUG/exec";
     const queryParams = window.location.search || "";
+    const isTestMode = /(?:\?|&)(?:test|ujicoba)=1(?:&|$)/i.test(queryParams);
+    const baseUrl = isTestMode ? TEST_WEBAPP_URL : MAIN_WEBAPP_URL;
+
+    function startTopPreloaderAnimation() {
+      if (progressInterval) clearInterval(progressInterval);
+      currentProgress = 15;
+      if (progressBar) progressBar.style.width = currentProgress + '%';
+
+      const setStatus = function(txt) {
+        if (!statusTextEl) return;
+        statusTextEl.style.opacity = '0';
+        setTimeout(function() {
+          statusTextEl.innerText = txt;
+          statusTextEl.style.opacity = '1';
+        }, 140);
+      };
+
+      statusTimers.push(setTimeout(function() { setStatus("Memuat Varian Dimsum..."); }, 900));
+      statusTimers.push(setTimeout(function() { setStatus("Menyiapkan Promo & Voucher..."); }, 1900));
+      statusTimers.push(setTimeout(function() { setStatus("Menyajikan Menu untuk Anda..."); }, 3000));
+
+      progressInterval = setInterval(function() {
+        if (currentProgress < 50) currentProgress += 3.2;
+        else if (currentProgress < 80) currentProgress += 1.6;
+        else if (currentProgress < 94) currentProgress += (94 - currentProgress) * 0.08 + 0.1;
+        if (progressBar) progressBar.style.width = Math.min(94, currentProgress) + '%';
+      }, 75);
+    }
+
+    function stopTopPreloaderAnimation() {
+      if (progressInterval) {
+        clearInterval(progressInterval);
+        progressInterval = null;
+      }
+      statusTimers.forEach(function(t) { clearTimeout(t); });
+      statusTimers = [];
+    }
 
     /**
-     * Menghilangkan layar preloader secara instan & bersih
+     * Menghilangkan layar preloader tunggal tepat saat katalog siap (APP_READY)
      */
     function hidePreloader() {
+      stopTopPreloaderAnimation();
+      if (progressBar) {
+        progressBar.style.transition = 'width 0.12s ease-out';
+        progressBar.style.width = '100%';
+      }
       if (preloader && preloader.style.display !== 'none') {
-        preloader.style.opacity = '0';
-        preloader.style.pointerEvents = 'none';
         setTimeout(function() {
-          preloader.style.display = 'none';
-        }, 220);
+          preloader.style.opacity = '0';
+          preloader.style.pointerEvents = 'none';
+          setTimeout(function() {
+            preloader.style.display = 'none';
+          }, 220);
+        }, 80);
       }
     }
 
@@ -875,13 +991,18 @@
       }
 
       // 3. KONDISI NORMAL (Termasuk Threads iOS, WhatsApp, Safari, Chrome, dll.): Pemuatan Paralel Kilat
+      startTopPreloaderAnimation();
       frame.src = baseUrl + queryParams;
 
-      // Event listener saat iframe selesai memuat
+      // Event listener saat iframe selesai memuat (tunggu sinyal APP_READY atau fallback singkat 900ms setelah onload)
       frame.onload = function() {
         if (frame.src !== "about:blank") {
-          hasFrameLoadedOnce = true;
-          hidePreloader();
+          setTimeout(function() {
+            if (!hasFrameLoadedOnce) {
+              hasFrameLoadedOnce = true;
+              hidePreloader();
+            }
+          }, 900);
         }
       };
 
