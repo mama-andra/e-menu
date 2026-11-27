@@ -858,23 +858,9 @@
       const isAndroid = /Android/i.test(ua);
       const isInstagram = /Instagram|FB_IAB|FBAV|FBAN/i.test(ua);
 
-      // 1. KONDISI KHUSUS: iOS Instagram (Solusi 1: Auto-Trigger & 1-Click Safari Launcher)
+      // 1. KONDISI KHUSUS: iOS Instagram (Cara 1: Direct Top-Level Redirect Tanpa Bingkai Iframe Lapis ke-1)
       if (isIos && isInstagram) {
-        hidePreloader();
-
-        const safariUrl = getIosSafariSchemeUrl();
-        const btnSafari = document.getElementById('btnOpenSafariIos');
-        if (btnSafari) btnSafari.href = safariUrl;
-
-        const guideScreen = document.getElementById('iosInstagramGuideScreen');
-        if (guideScreen) guideScreen.classList.remove('hidden');
-
-        // Langsung picu protokol resmi x-safari-https:// agar iPhone langsung menawarkan pindah ke Safari
-        setTimeout(function() {
-          try {
-            window.location.href = safariUrl;
-          } catch (e) {}
-        }, 120);
+        window.location.replace(baseUrl + queryParams);
         return;
       }
 
