@@ -168,7 +168,7 @@
   }
   </script>
 
-  <!-- PURE LIGHTWEIGHT INLINE CSS (100% VISUAL PRELOADER ORIGINAL + ZERO TAILWIND JS OVERHEAD) -->
+  <!-- PURE LIGHTWEIGHT INLINE CSS (100% TEMA CERAH WEBAPP D'MASAKIN) -->
   <style>
     html, body {
       margin: 0;
@@ -202,7 +202,7 @@
       background-color: #F4F7F5;
     }
 
-    /* PRELOADER SCREEN ASLI (100% PERSIS TAMPILAN SEMULA: WHITE CARD + GREEN SPINNER) */
+    /* PRELOADER SCREEN ASLI (WHITE CARD + GREEN SPINNER) */
     #preloader {
       position: fixed;
       top: 0;
@@ -273,12 +273,12 @@
       100% { transform: rotate(360deg); }
     }
 
-    @keyframes pulseGlow {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.05); opacity: 0.9; }
+    @keyframes floatArrow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
     }
-    .animate-pulse-glow {
-      animation: pulseGlow 2s ease-in-out infinite;
+    .animate-float-arrow {
+      animation: floatArrow 1.5s ease-in-out infinite;
     }
 
     /* W3C & Google-Compliant Accessible Bot Layer (Anti-Bocor Desktop) */
@@ -379,7 +379,35 @@
       color: #ffffff;
     }
 
-    /* STYLING KHUSUS PENYELAMAT IOS INSTAGRAM (SOLUSI 1: 1-CLICK X-SAFARI-HTTPS LAUNCHER) */
+    /* ====================================================================== */
+    /* STYLING PANDUAN IPHONE INSTAGRAM (TEMA CERAH SENADA WEBAPP D'MASAKIN)  */
+    /* ====================================================================== */
+    #iosFloatingArrowGuide {
+      position: fixed;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      pointer-events: none;
+      z-index: 10005;
+    }
+    .arrow-guide-badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background-color: #2E6F40;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 10.5px;
+      padding: 7px 13px;
+      border-radius: 9999px;
+      box-shadow: 0 8px 20px rgba(46, 111, 64, 0.25);
+      border: 1.5px solid #ffffff;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
     #iosInstagramGuideScreen {
       position: fixed;
       inset: 0;
@@ -388,170 +416,163 @@
       padding: 24px 20px;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      background: linear-gradient(180deg, #0D1A13 0%, #1A2E22 50%, #0A140E 100%);
-      color: #ffffff;
+      align-items: center;
+      justify-content: center;
+      background-color: #F4F7F5;
+      color: #1A2E22;
       box-sizing: border-box;
     }
-    .ios-blur-accent {
-      position: absolute;
-      top: -64px;
-      right: -64px;
-      width: 240px;
-      height: 240px;
-      background: rgba(16, 185, 129, 0.15);
-      border-radius: 50%;
-      filter: blur(48px);
-      pointer-events: none;
-    }
-    .ios-header {
-      text-align: center;
+    .ios-guide-card {
+      background: #FFFFFF;
+      border: 1px solid #DCE8E0;
+      padding: 26px 22px 22px;
+      border-radius: 28px;
+      box-shadow: 0 16px 40px -10px rgba(26, 46, 34, 0.08);
       position: relative;
       z-index: 10;
-      padding-top: 12px;
+      text-align: center;
+      max-width: 350px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .ios-brand-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 16px;
     }
     .ios-logo-box {
       width: 64px;
       height: 64px;
-      border-radius: 16px;
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      padding: 8px;
-      margin: 0 auto 8px;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      box-shadow: 0 20px 25px -5px rgba(0,0,0,0.3);
+      border-radius: 18px;
+      background: #FFFFFF;
+      border: 1px solid #E2ECE5;
+      padding: 6px;
+      margin: 0 auto 10px;
+      box-shadow: 0 6px 16px rgba(46, 111, 64, 0.08);
       display: flex;
       align-items: center;
       justify-content: center;
+      overflow: hidden;
+    }
+    .ios-logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
     }
     .ios-brand-title {
       font-family: 'Space Grotesk', sans-serif;
-      font-weight: 900;
+      font-weight: 800;
       font-size: 18px;
-      color: #ffffff;
-      text-transform: uppercase;
+      color: #1A2E22;
       margin: 0;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.01em;
     }
     .ios-brand-sub {
       font-size: 9.5px;
-      color: #6ee7b7;
+      color: #2E6F40;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.15em;
-      margin: 2px 0 0;
+      letter-spacing: 0.14em;
+      margin: 3px 0 0;
     }
-    .ios-guide-card {
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      padding: 22px 20px;
-      border-radius: 28px;
-      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
-      margin: auto;
-      position: relative;
-      z-index: 10;
-      text-align: center;
-      max-width: 384px;
-      width: 100%;
-      box-sizing: border-box;
-    }
-    .ios-safari-icon {
-      width: 56px;
-      height: 56px;
-      border-radius: 16px;
-      background-color: #fbbf24;
-      color: #0a0a0a;
-      display: flex;
+    .ios-iphone-pill {
+      display: inline-flex;
       align-items: center;
-      justify-content: center;
-      font-size: 26px;
-      font-weight: 900;
-      margin: 0 auto 12px;
-      box-shadow: 0 10px 15px -3px rgba(251, 191, 36, 0.3);
-    }
-    .ios-card-title {
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 900;
-      font-size: 16px;
-      color: #fcd34d;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      line-height: 1.25;
-      margin: 0 0 6px;
+      gap: 6px;
+      background-color: #EBF4EE;
+      color: #2E6F40;
+      border: 1px solid #CBE2D2;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      font-size: 10.5px;
+      font-weight: 800;
+      margin-bottom: 10px;
     }
     .ios-card-desc {
       font-size: 12px;
-      color: #d1fae5;
+      color: #5A6F62;
       font-weight: 600;
       line-height: 1.45;
-      margin: 0 0 16px;
+      margin: 0 0 14px;
     }
-    .ios-actions-group {
+    .ios-steps-box {
+      background-color: #F4F7F5;
+      border: 1px solid #E2ECE5;
+      padding: 14px 15px;
+      border-radius: 18px;
+      text-align: left;
+      margin: 0 0 16px;
       display: flex;
       flex-direction: column;
       gap: 10px;
     }
-    .btn-open-safari {
-      width: 100%;
-      padding: 14px 16px;
-      border-radius: 16px;
-      background-color: #fbbf24;
-      color: #0a0a0a;
-      font-weight: 900;
-      font-size: 13px;
-      letter-spacing: 0.02em;
-      border: none;
-      text-decoration: none;
-      cursor: pointer;
+    .ios-step-row {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .ios-step-row.border-top {
+      border-top: 1px solid #E2ECE5;
+      padding-top: 10px;
+    }
+    .ios-step-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: #2E6F40;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 10.5px;
       display: flex;
       align-items: center;
       justify-content: center;
+      flex-shrink: 0;
+    }
+    .ios-step-text {
+      font-size: 12px;
+      color: #1A2E22;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+    .ios-actions-group {
+      display: flex;
+      flex-direction: column;
       gap: 9px;
-      box-shadow: 0 8px 20px rgba(251, 191, 36, 0.3);
-      box-sizing: border-box;
-      transition: transform 0.1s, background-color 0.15s;
-    }
-    .btn-open-safari:active {
-      transform: scale(0.96);
-    }
-    .btn-open-safari:hover {
-      background-color: #f59e0b;
     }
     .btn-copy-link {
       width: 100%;
-      padding: 12px;
-      border-radius: 16px;
+      padding: 12.5px 14px;
+      border-radius: 15px;
       background-color: #2E6F40;
       color: #ffffff;
       font-weight: 800;
       font-size: 12px;
-      letter-spacing: 0.025em;
+      letter-spacing: 0.01em;
       border: none;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+      box-shadow: 0 6px 16px rgba(46, 111, 64, 0.18);
       transition: transform 0.1s, background-color 0.15s;
     }
     .btn-copy-link:active {
-      transform: scale(0.96);
+      transform: scale(0.97);
     }
     .btn-copy-link:hover {
       background-color: #255B34;
     }
     .btn-wa-direct {
       width: 100%;
-      padding: 11px;
-      border-radius: 16px;
-      background-color: rgba(255, 255, 255, 0.1);
-      color: #a7f3d0;
-      border: 1px solid rgba(52, 211, 153, 0.4);
-      font-weight: 700;
+      padding: 11.5px 14px;
+      border-radius: 15px;
+      background-color: #FFFFFF;
+      color: #2E6F40;
+      border: 1.5px solid #CBE2D2;
+      font-weight: 800;
       font-size: 12px;
       text-decoration: none;
       display: flex;
@@ -562,19 +583,14 @@
       transition: background-color 0.15s;
     }
     .btn-wa-direct:hover {
-      background-color: rgba(255, 255, 255, 0.2);
-    }
-    .ios-footer {
-      text-align: center;
-      position: relative;
-      z-index: 10;
-      padding-bottom: 8px;
+      background-color: #F4F7F5;
     }
     .ios-footer-copy {
       font-size: 10px;
-      color: #94a3b8;
+      color: #82968A;
       font-weight: 600;
-      margin: 6px 0 0;
+      margin: 16px 0 0;
+      text-align: center;
     }
     .hidden {
       display: none !important;
@@ -583,7 +599,7 @@
 </head>
 <body>
 
-  <!-- Screen Preloader Terpusat Presisi (100% Visual Semula: White Card + Green Spinner) -->
+  <!-- Screen Preloader Terpusat Presisi (White Card + Green Spinner) -->
   <div id="preloader" aria-live="polite">
     <div class="loader-card">
       <div class="spinner"></div>
@@ -613,64 +629,69 @@
     </div>
   </div>
 
-  <!-- Layar Peluncur Langsung Safari (Solusi 1: x-safari-https://) untuk Pengguna iOS Instagram -->
-  <div id="iosInstagramGuideScreen" class="hidden">
-    <div class="ios-blur-accent"></div>
+  <!-- Penunjuk Sudut Kanan Atas untuk Pengguna iPhone di Instagram -->
+  <div id="iosFloatingArrowGuide" class="hidden animate-float-arrow">
+    <div class="arrow-guide-badge">
+      <span>Ketuk (•••) di sini</span>
+      <i class="fa-solid fa-arrow-up text-xs"></i>
+    </div>
+  </div>
 
-    <!-- Header Logo & Brand -->
-    <div class="ios-header">
-      <div class="ios-logo-box">
-        <svg viewBox="0 0 100 100" style="width:40px; height:40px; fill:none; stroke:#6ee7b7; stroke-width:2.5;">
-          <path d="M43,24 Q39,16 43,8 M50,22 Q46,12 50,4 M57,24 Q53,16 57,8" stroke-width="4.5" stroke-linecap="round"/>
-          <path d="M50,28 C30,28 20,44 20,65 C20,83 32,92 50,92 C68,92 80,83 80,65 C80,44 70,28 50,28 Z" fill="#ffffff" stroke="#2E6F40" stroke-width="3"/>
-        </svg>
-      </div>
-      <div>
+  <!-- Halaman Sambutan Pengguna iPhone di Instagram (Tema Cerah Senada WebApp D'Masakin) -->
+  <div id="iosInstagramGuideScreen" class="hidden">
+    <div class="ios-guide-card">
+      <!-- Logo & Nama Toko Resmi -->
+      <div class="ios-brand-header">
+        <div class="ios-logo-box">
+          <img src="https://mama-andra.my.id/images/favicon.ico" alt="Logo D'Masakin Dimsum">
+        </div>
         <h2 class="ios-brand-title">D'Masakin Dimsum</h2>
         <p class="ios-brand-sub">by MAMA ANDRA</p>
       </div>
-    </div>
 
-    <!-- Kotak Peluncur 1-Klik Safari -->
-    <div class="ios-guide-card">
-      <div class="ios-safari-icon animate-pulse-glow">
-        <i class="fa-brands fa-safari"></i>
+      <!-- Penanda Khusus Pengguna iPhone -->
+      <div class="ios-iphone-pill">
+        <i class="fa-brands fa-apple" style="font-size:12px;"></i>
+        <span>Khusus Pengguna iPhone</span>
       </div>
 
-      <div>
-        <h3 class="ios-card-title">
-          Buka Katalog di Safari
-        </h3>
-        <p class="ios-card-desc">
-          Ketuk tombol di bawah ini untuk langsung membuka katalog menu lengkap &amp; pemesanan online di Safari.
-        </p>
+      <p class="ios-card-desc">
+        Agar katalog menu dapat terbuka di iPhone Anda, silakan buka melalui Safari:
+      </p>
+
+      <!-- 2 Langkah Singkat & Jelas -->
+      <div class="ios-steps-box">
+        <div class="ios-step-row">
+          <span class="ios-step-badge">1</span>
+          <span class="ios-step-text">
+            Ketuk titik tiga <strong>(•••)</strong> di pojok kanan atas.
+          </span>
+        </div>
+        <div class="ios-step-row border-top">
+          <span class="ios-step-badge">2</span>
+          <span class="ios-step-text">
+            Pilih <strong>"Buka di Browser Eksternal"</strong>.
+          </span>
+        </div>
       </div>
 
-      <!-- Tombol Aksi 1-Klik Langsung Lompat ke Safari -->
+      <!-- Tombol Aksi -->
       <div class="ios-actions-group">
-        <a id="btnOpenSafariIos" href="x-safari-https://mama-andra.my.id/" onclick="openIosSafariDirect(event)" class="btn-open-safari">
-          <i class="fa-brands fa-safari" style="font-size:16px;"></i>
-          <span>Buka Katalog Menu (Safari)</span>
-        </a>
-
         <button type="button" id="btnCopyLinkIos" onclick="copyWebsiteLink()" class="btn-copy-link">
-          <i class="fa-regular fa-copy text-sm"></i>
-          <span id="btnCopyLinkText">Salin Tautan (Buka Manual)</span>
+          <i class="fa-regular fa-copy"></i>
+          <span id="btnCopyLinkText">Salin Link Menu</span>
         </button>
 
         <a href="https://wa.me/6281295734174?text=Halo%20Admin%20Dimsum%20Mama%20Andra,%20saya%20ingin%20memesan%20dimsum" target="_blank" rel="noopener noreferrer" class="btn-wa-direct">
-          <i class="fa-brands fa-whatsapp text-sm" style="color:#6ee7b7;"></i>
-          <span>Pesan via WhatsApp Langsung</span>
+          <i class="fa-brands fa-whatsapp" style="font-size:14px;"></i>
+          <span>Pesan via WhatsApp</span>
         </a>
       </div>
     </div>
 
-    <!-- Footer -->
-    <div class="ios-footer">
-      <p class="ios-footer-copy">
-        D'Masakin Dimsum by Mama Andra &bull; 2026
-      </p>
-    </div>
+    <p class="ios-footer-copy">
+      D'Masakin Dimsum by Mama Andra &bull; 2026
+    </p>
   </div>
 
   <!-- ========================================================== -->
@@ -769,28 +790,6 @@
     }
 
     /**
-     * Membentuk URL skema resmi Apple Safari (x-safari-https://) dari URL aktif saat ini
-     */
-    function getIosSafariSchemeUrl() {
-      const cleanUrl = (window.location.href || "https://mama-andra.my.id/").replace(/^https?:\/\//i, '');
-      return "x-safari-https://" + cleanUrl;
-    }
-
-    /**
-     * Memicu pembukaan langsung aplikasi Safari di iPhone (Solusi 1)
-     */
-    function openIosSafariDirect(event) {
-      try {
-        const safariUrl = getIosSafariSchemeUrl();
-        const btn = document.getElementById('btnOpenSafariIos');
-        if (btn) btn.href = safariUrl;
-        window.location.href = safariUrl;
-      } catch (e) {
-        console.warn("Gagal memicu Safari scheme:", e);
-      }
-    }
-
-    /**
      * Menyalin tautan situs ke clipboard pengguna dengan feedback visual
      */
     function copyWebsiteLink() {
@@ -798,9 +797,9 @@
       const textBtn = document.getElementById('btnCopyLinkText');
 
       const setSuccess = () => {
-        if (textBtn) textBtn.innerText = "✓ Tautan Disalin! Tempel di Safari";
+        if (textBtn) textBtn.innerText = "✓ Link Disalin! Tempel di Safari";
         setTimeout(() => {
-          if (textBtn) textBtn.innerText = "Salin Tautan (Buka Manual)";
+          if (textBtn) textBtn.innerText = "Salin Link Menu";
         }, 3000);
       };
 
@@ -858,9 +857,14 @@
       const isAndroid = /Android/i.test(ua);
       const isInstagram = /Instagram|FB_IAB|FBAV|FBAN/i.test(ua);
 
-      // 1. KONDISI KHUSUS: iOS Instagram (Cara 1: Direct Top-Level Redirect Tanpa Bingkai Iframe Lapis ke-1)
+      // 1. KONDISI KHUSUS: iOS Instagram (Panduan Cerah & Minimalis Senada Tema WebApp)
       if (isIos && isInstagram) {
-        window.location.replace(baseUrl + queryParams);
+        hidePreloader();
+
+        const guideScreen = document.getElementById('iosInstagramGuideScreen');
+        const arrowGuide = document.getElementById('iosFloatingArrowGuide');
+        if (guideScreen) guideScreen.classList.remove('hidden');
+        if (arrowGuide) arrowGuide.classList.remove('hidden');
         return;
       }
 
@@ -870,7 +874,7 @@
         if (androidBanner) androidBanner.classList.remove('hidden');
       }
 
-      // 3. KONDISI NORMAL (Termasuk Threads iOS, Safari, Chrome, dll.): Pemuatan Paralel Kilat
+      // 3. KONDISI NORMAL (Termasuk Threads iOS, WhatsApp, Safari, Chrome, dll.): Pemuatan Paralel Kilat
       frame.src = baseUrl + queryParams;
 
       // Event listener saat iframe selesai memuat
