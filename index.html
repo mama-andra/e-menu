@@ -273,6 +273,14 @@
       100% { transform: rotate(360deg); }
     }
 
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.05); opacity: 0.9; }
+    }
+    .animate-pulse-glow {
+      animation: pulseGlow 2s ease-in-out infinite;
+    }
+
     /* W3C & Google-Compliant Accessible Bot Layer (Anti-Bocor Desktop) */
     .crawler-semantic-layer {
       position: absolute !important;
@@ -371,6 +379,203 @@
       color: #ffffff;
     }
 
+    /* STYLING KHUSUS PENYELAMAT IOS INSTAGRAM (SOLUSI 1: 1-CLICK X-SAFARI-HTTPS LAUNCHER) */
+    #iosInstagramGuideScreen {
+      position: fixed;
+      inset: 0;
+      z-index: 10004;
+      overflow-y: auto;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: linear-gradient(180deg, #0D1A13 0%, #1A2E22 50%, #0A140E 100%);
+      color: #ffffff;
+      box-sizing: border-box;
+    }
+    .ios-blur-accent {
+      position: absolute;
+      top: -64px;
+      right: -64px;
+      width: 240px;
+      height: 240px;
+      background: rgba(16, 185, 129, 0.15);
+      border-radius: 50%;
+      filter: blur(48px);
+      pointer-events: none;
+    }
+    .ios-header {
+      text-align: center;
+      position: relative;
+      z-index: 10;
+      padding-top: 12px;
+    }
+    .ios-logo-box {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 8px;
+      margin: 0 auto 8px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 20px 25px -5px rgba(0,0,0,0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .ios-brand-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 900;
+      font-size: 18px;
+      color: #ffffff;
+      text-transform: uppercase;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+    .ios-brand-sub {
+      font-size: 9.5px;
+      color: #6ee7b7;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin: 2px 0 0;
+    }
+    .ios-guide-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      padding: 22px 20px;
+      border-radius: 28px;
+      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+      margin: auto;
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      max-width: 384px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .ios-safari-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background-color: #fbbf24;
+      color: #0a0a0a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      font-weight: 900;
+      margin: 0 auto 12px;
+      box-shadow: 0 10px 15px -3px rgba(251, 191, 36, 0.3);
+    }
+    .ios-card-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 900;
+      font-size: 16px;
+      color: #fcd34d;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      line-height: 1.25;
+      margin: 0 0 6px;
+    }
+    .ios-card-desc {
+      font-size: 12px;
+      color: #d1fae5;
+      font-weight: 600;
+      line-height: 1.45;
+      margin: 0 0 16px;
+    }
+    .ios-actions-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .btn-open-safari {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background-color: #fbbf24;
+      color: #0a0a0a;
+      font-weight: 900;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+      border: none;
+      text-decoration: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      box-shadow: 0 8px 20px rgba(251, 191, 36, 0.3);
+      box-sizing: border-box;
+      transition: transform 0.1s, background-color 0.15s;
+    }
+    .btn-open-safari:active {
+      transform: scale(0.96);
+    }
+    .btn-open-safari:hover {
+      background-color: #f59e0b;
+    }
+    .btn-copy-link {
+      width: 100%;
+      padding: 12px;
+      border-radius: 16px;
+      background-color: #2E6F40;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.025em;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+      transition: transform 0.1s, background-color 0.15s;
+    }
+    .btn-copy-link:active {
+      transform: scale(0.96);
+    }
+    .btn-copy-link:hover {
+      background-color: #255B34;
+    }
+    .btn-wa-direct {
+      width: 100%;
+      padding: 11px;
+      border-radius: 16px;
+      background-color: rgba(255, 255, 255, 0.1);
+      color: #a7f3d0;
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      font-weight: 700;
+      font-size: 12px;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-sizing: border-box;
+      transition: background-color 0.15s;
+    }
+    .btn-wa-direct:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+    .ios-footer {
+      text-align: center;
+      position: relative;
+      z-index: 10;
+      padding-bottom: 8px;
+    }
+    .ios-footer-copy {
+      font-size: 10px;
+      color: #94a3b8;
+      font-weight: 600;
+      margin: 6px 0 0;
+    }
     .hidden {
       display: none !important;
     }
@@ -405,6 +610,66 @@
       <button type="button" onclick="dismissAndroidBanner()" class="btn-close-banner">
         <i class="fa-solid fa-xmark text-xs"></i>
       </button>
+    </div>
+  </div>
+
+  <!-- Layar Peluncur Langsung Safari (Solusi 1: x-safari-https://) untuk Pengguna iOS Instagram -->
+  <div id="iosInstagramGuideScreen" class="hidden">
+    <div class="ios-blur-accent"></div>
+
+    <!-- Header Logo & Brand -->
+    <div class="ios-header">
+      <div class="ios-logo-box">
+        <svg viewBox="0 0 100 100" style="width:40px; height:40px; fill:none; stroke:#6ee7b7; stroke-width:2.5;">
+          <path d="M43,24 Q39,16 43,8 M50,22 Q46,12 50,4 M57,24 Q53,16 57,8" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M50,28 C30,28 20,44 20,65 C20,83 32,92 50,92 C68,92 80,83 80,65 C80,44 70,28 50,28 Z" fill="#ffffff" stroke="#2E6F40" stroke-width="3"/>
+        </svg>
+      </div>
+      <div>
+        <h2 class="ios-brand-title">D'Masakin Dimsum</h2>
+        <p class="ios-brand-sub">by MAMA ANDRA</p>
+      </div>
+    </div>
+
+    <!-- Kotak Peluncur 1-Klik Safari -->
+    <div class="ios-guide-card">
+      <div class="ios-safari-icon animate-pulse-glow">
+        <i class="fa-brands fa-safari"></i>
+      </div>
+
+      <div>
+        <h3 class="ios-card-title">
+          Buka Katalog di Safari
+        </h3>
+        <p class="ios-card-desc">
+          Ketuk tombol di bawah ini untuk langsung membuka katalog menu lengkap &amp; pemesanan online di Safari.
+        </p>
+      </div>
+
+      <!-- Tombol Aksi 1-Klik Langsung Lompat ke Safari -->
+      <div class="ios-actions-group">
+        <a id="btnOpenSafariIos" href="x-safari-https://mama-andra.my.id/" onclick="openIosSafariDirect(event)" class="btn-open-safari">
+          <i class="fa-brands fa-safari" style="font-size:16px;"></i>
+          <span>Buka Katalog Menu (Safari)</span>
+        </a>
+
+        <button type="button" id="btnCopyLinkIos" onclick="copyWebsiteLink()" class="btn-copy-link">
+          <i class="fa-regular fa-copy text-sm"></i>
+          <span id="btnCopyLinkText">Salin Tautan (Buka Manual)</span>
+        </button>
+
+        <a href="https://wa.me/6281295734174?text=Halo%20Admin%20Dimsum%20Mama%20Andra,%20saya%20ingin%20memesan%20dimsum" target="_blank" rel="noopener noreferrer" class="btn-wa-direct">
+          <i class="fa-brands fa-whatsapp text-sm" style="color:#6ee7b7;"></i>
+          <span>Pesan via WhatsApp Langsung</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="ios-footer">
+      <p class="ios-footer-copy">
+        D'Masakin Dimsum by Mama Andra &bull; 2026
+      </p>
     </div>
   </div>
 
@@ -504,6 +769,67 @@
     }
 
     /**
+     * Membentuk URL skema resmi Apple Safari (x-safari-https://) dari URL aktif saat ini
+     */
+    function getIosSafariSchemeUrl() {
+      const cleanUrl = (window.location.href || "https://mama-andra.my.id/").replace(/^https?:\/\//i, '');
+      return "x-safari-https://" + cleanUrl;
+    }
+
+    /**
+     * Memicu pembukaan langsung aplikasi Safari di iPhone (Solusi 1)
+     */
+    function openIosSafariDirect(event) {
+      try {
+        const safariUrl = getIosSafariSchemeUrl();
+        const btn = document.getElementById('btnOpenSafariIos');
+        if (btn) btn.href = safariUrl;
+        window.location.href = safariUrl;
+      } catch (e) {
+        console.warn("Gagal memicu Safari scheme:", e);
+      }
+    }
+
+    /**
+     * Menyalin tautan situs ke clipboard pengguna dengan feedback visual
+     */
+    function copyWebsiteLink() {
+      const currentUrl = window.location.href;
+      const textBtn = document.getElementById('btnCopyLinkText');
+
+      const setSuccess = () => {
+        if (textBtn) textBtn.innerText = "✓ Tautan Disalin! Tempel di Safari";
+        setTimeout(() => {
+          if (textBtn) textBtn.innerText = "Salin Tautan (Buka Manual)";
+        }, 3000);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(currentUrl).then(setSuccess).catch(() => {
+          fallbackCopy(currentUrl, setSuccess);
+        });
+      } else {
+        fallbackCopy(currentUrl, setSuccess);
+      }
+    }
+
+    function fallbackCopy(text, callback) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.top = "0";
+      ta.style.left = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand('copy');
+        if (callback) callback();
+      } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    /**
      * Memicu pengalihan otomatis ke Google Chrome asli pada Android
      */
     function openAndroidChromeIntent() {
@@ -524,21 +850,41 @@
     /**
      * ====================================================================
      * SMART ENVIRONMENT DETECTOR & EARLY PARALLEL INGESTION
-     * (KONSEP 1: iOS Instagram Langsung Membuka Katalog Menu Persis Seperti Threads)
      * ====================================================================
      */
     (function initEnvironmentRouter() {
       const ua = navigator.userAgent || navigator.vendor || window.opera || "";
+      const isIos = /iPhone|iPad|iPod/i.test(ua);
       const isAndroid = /Android/i.test(ua);
       const isInstagram = /Instagram|FB_IAB|FBAV|FBAN/i.test(ua);
 
-      // 1. KONDISI KHUSUS: Android Instagram (Tampilkan Banner Pintas Chrome)
+      // 1. KONDISI KHUSUS: iOS Instagram (Solusi 1: Auto-Trigger & 1-Click Safari Launcher)
+      if (isIos && isInstagram) {
+        hidePreloader();
+
+        const safariUrl = getIosSafariSchemeUrl();
+        const btnSafari = document.getElementById('btnOpenSafariIos');
+        if (btnSafari) btnSafari.href = safariUrl;
+
+        const guideScreen = document.getElementById('iosInstagramGuideScreen');
+        if (guideScreen) guideScreen.classList.remove('hidden');
+
+        // Langsung picu protokol resmi x-safari-https:// agar iPhone langsung menawarkan pindah ke Safari
+        setTimeout(function() {
+          try {
+            window.location.href = safariUrl;
+          } catch (e) {}
+        }, 120);
+        return;
+      }
+
+      // 2. KONDISI KHUSUS: Android Instagram
       if (isAndroid && isInstagram) {
         const androidBanner = document.getElementById('androidInstaTopBanner');
         if (androidBanner) androidBanner.classList.remove('hidden');
       }
 
-      // 2. PEMUATAN LANGSUNG PARALEL KILAT SEJAK MILIDETIK PERTAMA (Termasuk iOS Instagram & Threads)
+      // 3. KONDISI NORMAL (Termasuk Threads iOS, Safari, Chrome, dll.): Pemuatan Paralel Kilat
       frame.src = baseUrl + queryParams;
 
       // Event listener saat iframe selesai memuat
